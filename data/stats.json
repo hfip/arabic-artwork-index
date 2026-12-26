@@ -1,0 +1,19 @@
+{
+  "last_updated": "2026-12-26T23:45:44Z",
+  "tmdb_enabled": false,
+  "sources": [
+    "apple_itunes_sa",
+    "apple_tv_sa"
+  ],
+  "total_titles": 60,
+  "movies": 49,
+  "tv_shows": 11,
+  "arabic_poster_coverage": 12,
+  "arabic_logo_coverage": 0,
+  "arabic_poster_coverage_pct": 20.0,
+  "arabic_logo_coverage_pct": 0.0,
+  "complete_titles": 0,
+  "gaps_count": 60,
+  "external_arabic_artwork": 12,
+  "mode": "apple_public"
+}
