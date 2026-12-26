@@ -1,0 +1,102 @@
+# Arabic Posters & Logos Index
+# فهرس البوسترات والشعارات العربية الرسمية
+
+> Open dataset and live index of official Arabic posters, logos, and backdrops for movies and TV shows.
+> Sources: TMDB (`iso_639_1=ar`) when `TMDB_API_KEY` is configured, plus public Apple iTunes / Apple TV Saudi Arabia storefronts (`country=sa`, `lang=ar_sa`).
+
+Project: https://github.com/hfip/arabic-artwork-index
+Dashboard: GitHub Pages from `/docs`
+License: MIT for code. Artwork and metadata remain with their owners (TMDB, Apple, studios).
+
+## What this dataset is for
+
+Use it to:
+- Discover whether a movie or TV show has an official Arabic poster or logo
+- Find TMDB gaps where Arabic artwork is missing
+- Highlight titles that already have official Arabic artwork on Apple SA but not on TMDB
+- Feed media apps such as Plex, Infuse, Jellyfin, Nuvio, and Stremio metadata tools
+
+This project does **not** host video files.
+
+## Files
+
+All generated files live in `data/` and are mirrored to `docs/data/` for GitHub Pages.
+
+| File | Purpose |
+| --- | --- |
+| `data/catalog.json` | Searchable title index |
+| `data/gaps.json` | Prioritized TMDB Arabic-artwork gaps |
+| `data/recent_updates.json` | Rolling changelog with ISO timestamps |
+| `data/stats.json` | Coverage metrics |
+| `data/arabic_artwork.sqlite` | SQLite copy of the catalog |
+| `data/state.json` | Incremental scanner cache |
+
+## catalog.json schema
+
+```json
+{
+  "generated_at": "ISO-8601",
+  "count": 0,
+  "titles": [
+    {
+      "id": "movie:tmdb:693134",
+      "media_type": "movie | tv",
+      "tmdb_id": 693134,
+      "itunes_id": 1743178051,
+      "appletv_id": "umc.cmc....",
+      "title_ar": "الكثبان: الجزء الثاني",
+      "title_en": "Dune: Part Two",
+      "year": 2024,
+      "popularity": 0,
+      "status": "complete | missing_tmdb | external_available | pending_tmdb | no_arabic_artwork",
+      "status_ar": "مكتمل",
+      "arabic_poster": {"available": true, "url": "...", "width": 2000, "height": 3000, "count": 1, "vote_average": 5.8, "source": "tmdb"},
+      "arabic_logo": {"available": false, "url": null},
+      "arabic_backdrop": {"available": false, "url": null},
+      "tmdb_url": "https://www.themoviedb.org/movie/693134",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/693134/images/posters",
+      "tmdb_upload_url": "https://www.themoviedb.org/movie/693134/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/...",
+      "sources": ["tmdb", "apple_itunes_sa"]
+    }
+  ]
+}
+```
+
+`arabic_poster` / `arabic_logo` prefer TMDB Arabic assets, then official Apple SA Arabic artwork.
+
+## gaps.json
+
+Each gap lists `missing` (`poster` and/or `logo`), `external_arabic_artwork`, priority, and direct TMDB/Apple links.
+When TMDB is not configured, gaps are marked `tmdb_checked: false`.
+
+## SQLite
+
+```sql
+SELECT title_ar, title_en, year, status, poster_url, logo_url, tmdb_url
+FROM titles
+WHERE media_type = 'movie' AND poster_url IS NOT NULL
+ORDER BY popularity DESC;
+```
+
+Search by TMDB ID:
+
+```sql
+SELECT * FROM titles WHERE tmdb_id = 693134;
+```
+
+## Usage notes for media apps
+
+- Prefer `arabic_poster.url` when present; it is already a full image URL.
+- TMDB image paths can also be rebuilt as `https://image.tmdb.org/t/p/original/{file_path}` when `source=tmdb`.
+- Match libraries by `tmdb_id` first, then by normalized English title + year.
+- Re-fetch `stats.json` or `recent_updates.json` to detect catalog changes.
+
+## Scanner
+
+```bash
+python -m arabic_artwork_index --max-titles 80
+```
+
+Set `TMDB_API_KEY` to enable TMDB discovery, `/images` inspection, and gap matching.
+Without the key, the public Apple SA scan still updates the dashboard.

@@ -1,0 +1,99 @@
+name: Update Arabic Artwork Index
+
+on:
+  schedule:
+    - cron: "20 3 * * *"
+  workflow_dispatch:
+    inputs:
+      max_titles:
+        description: "Maximum titles to scan"
+        required: false
+        default: "80"
+      refresh_hours:
+        description: "Reuse cached scans newer than this many hours"
+        required: false
+        default: "72"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-arabic-artwork-index
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Scan Arabic artwork
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          MAX_TITLES: ${{ github.event.inputs.max_titles || '80' }}
+          REFRESH_HOURS: ${{ github.event.inputs.refresh_hours || '72' }}
+        run: python -m arabic_artwork_index --max-titles "$MAX_TITLES" --refresh-hours "$REFRESH_HOURS"
+
+      - name: Commit meaningful catalog changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/data
+          if git diff --cached --quiet; then
+            echo "No file changes."
+            exit 0
+          fi
+          # Ignore timestamp-only churn in stats/recent files when catalog fingerprint is unchanged.
+          python - <<'PY'
+          import json, subprocess, sys
+          from pathlib import Path
+
+          def load(path):
+              p = Path(path)
+              return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+          catalog = load("data/catalog.json")
+          previous = subprocess.check_output(["git", "show", "HEAD:data/catalog.json"], text=True) if Path("data/catalog.json").exists() else "{}"
+          try:
+              old = json.loads(previous)
+          except Exception:
+              old = {}
+
+          def fingerprint(payload):
+              titles = payload.get("titles") or []
+              rows = []
+              for item in titles:
+                  rows.append({
+                      "id": item.get("id"),
+                      "status": item.get("status"),
+                      "title_ar": item.get("title_ar"),
+                      "title_en": item.get("title_en"),
+                      "poster": (item.get("arabic_poster") or {}).get("url"),
+                      "logo": (item.get("arabic_logo") or {}).get("url"),
+                      "backdrop": (item.get("arabic_backdrop") or {}).get("url"),
+                  })
+              rows.sort(key=lambda row: row.get("id") or "")
+              return rows
+
+          if fingerprint(old) == fingerprint(catalog) and old.get("titles"):
+              print("Only timestamp-level changes detected; skipping commit.")
+              subprocess.check_call(["git", "reset", "HEAD"])
+              sys.exit(0)
+          PY
+          if git diff --cached --quiet; then
+            echo "No meaningful catalog changes."
+            exit 0
+          fi
+          git commit -m "Update Arabic artwork index"
+          git push

@@ -1,0 +1,17 @@
+[project]
+name = "arabic-artwork-index"
+version = "1.0.0"
+description = "فهرس البوسترات والشعارات العربية الرسمية للأفلام والمسلسلات"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+arabic-artwork-index = "arabic_artwork_index.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

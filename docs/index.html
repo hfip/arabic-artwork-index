@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>فهرس البوسترات والشعارات العربية الرسمية</title>
+    <meta
+      name="description"
+      content="فهرس حي للبوسترات والشعارات العربية الرسمية للأفلام والمسلسلات، مع كشف فجوات TMDB ومصادر Apple TV وiTunes السعودية."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Arabic Posters & Logos Index</p>
+        <h1>فهرس البوسترات والـ Logos العربية الرسمية</h1>
+        <p class="lede">
+          فهرس يتحدث تلقائياً للأفلام والمسلسلات: يرصد الأعمال الفنية العربية على TMDB ويقارنها
+          بما يتوفر رسمياً في متجر Apple وApple TV في السعودية.
+        </p>
+        <p class="mode" id="modeBanner">جاري تحميل حالة الفهرس…</p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="stats" id="statsGrid" aria-live="polite"></section>
+
+      <section class="panel">
+        <div class="toolbar">
+          <label class="search">
+            <span>بحث فوري</span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="العنوان العربي، الإنجليزي، أو رقم TMDB"
+              autocomplete="off"
+            />
+          </label>
+          <div class="filters" role="group" aria-label="تصفية النتائج">
+            <label>
+              النوع
+              <select id="typeFilter">
+                <option value="all">الكل</option>
+                <option value="movie">أفلام</option>
+                <option value="tv">مسلسلات</option>
+              </select>
+            </label>
+            <label>
+              الحالة
+              <select id="statusFilter">
+                <option value="all">الكل</option>
+                <option value="complete">مكتمل</option>
+                <option value="missing_tmdb">ناقص على TMDB</option>
+                <option value="external_available">متوفر بمصدر خارجي</option>
+                <option value="pending_tmdb">بانتظار TMDB</option>
+                <option value="recent">جديد مؤخراً</option>
+              </select>
+            </label>
+            <label>
+              نوع العمل الفني
+              <select id="artFilter">
+                <option value="all">الكل</option>
+                <option value="poster">بوستر</option>
+                <option value="logo">Logo</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <p class="result-count" id="resultCount"></p>
+        <div class="grid" id="catalogGrid"></div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <h2>التحديثات الأخيرة</h2>
+          <p>عناوين جديدة وبوسترات أو شعارات عربية رُصدت حديثاً.</p>
+        </div>
+        <ol class="updates" id="updatesList"></ol>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <h2>فجوات TMDB ذات الأولوية</h2>
+          <p>عناوين ينقصها بوستر أو شعار عربي على TMDB، مع إبراز ما يتوفر رسمياً خارج المنصة.</p>
+        </div>
+        <div class="gaps" id="gapsList"></div>
+      </section>
+    </main>
+
+    <footer class="wrap footer">
+      <p>
+        البيانات وصفية وروابط صور عامة. هذا المنتج يستخدم TMDB وواجهات Apple العامة، وغير تابع لأي منهما.
+        الملفات المفتوحة:
+        <a href="data/catalog.json">catalog.json</a> ·
+        <a href="data/gaps.json">gaps.json</a> ·
+        <a href="data/stats.json">stats.json</a> ·
+        <a href="data/arabic_artwork.sqlite">SQLite</a>
+      </p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
