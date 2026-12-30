@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-29T11:01:01Z",
-  "count": 62,
+  "generated_at": "2026-12-30T10:49:28Z",
+  "count": 60,
   "gaps": [
+    {
+      "id": "movie:tmdb:695721",
+      "tmdb_id": 695721,
+      "itunes_id": 1721802678,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "ألعاب الجوع: أنشودة الطيور المغردة والثعابين",
+      "title_en": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "year": 2023,
+      "popularity": 27.0372,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": true,
+      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d5/80/68/d5806852-81f7-149f-01fb-67418d0a3f86/Hunger_Games_AppleTV_AR_2x3.jpg/2000x3000bb.jpg",
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/695721",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/695721/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/the-hunger-games-the-ballad-of-songbirds-snakes/id1721802678?uo=2",
+      "priority": 157,
+      "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
+    },
     {
       "id": "movie:tmdb:10588",
       "tmdb_id": 10588,
@@ -31,152 +59,43 @@
       "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
     },
     {
-      "id": "movie:tmdb:1476746",
-      "tmdb_id": 1476746,
-      "itunes_id": 6827102437,
+      "id": "movie:tmdb:1615596",
+      "tmdb_id": 1615596,
+      "itunes_id": 6844176283,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "The Florist",
-      "title_en": "The Florist",
+      "title_ar": "Best Pancakes in the County",
+      "title_en": "Best Pancakes in the County",
       "year": 2026,
-      "popularity": 6.2322,
+      "popularity": 4.1409,
       "missing": [
         "poster",
         "logo"
       ],
       "external_arabic_artwork": true,
-      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d4/4d/97/d44d9734-95fa-bd7b-1bdc-d21bb8c2bd72/The_Florist_AR_AppleTV_2x3_2000x3000.jpg/2000x3000bb.jpg",
+      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/13/17/d2/1317d2e1-f400-b7fc-c565-3bf1a487341c/Best_Pancakes_AR_Apple_Portrait_2000x3000.jpg/2000x3000bb.jpg",
       "external_logo_url": null,
       "external_sources": [
         "tmdb",
         "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1476746",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1476746/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/the-florist/id6827102437?uo=2",
-      "priority": 136,
+      "tmdb_url": "https://www.themoviedb.org/movie/1615596",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1615596/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/best-pancakes-in-the-county/id6844176283?uo=2",
+      "priority": 134,
       "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
     },
     {
-      "id": "movie:tmdb:1512642",
-      "tmdb_id": 1512642,
-      "itunes_id": 1812671590,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": "Dancing with the Devil: The Making of Sinners",
-      "title_en": "Dancing with the Devil: The Making of Sinners",
-      "year": 2025,
-      "popularity": 1.016,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": true,
-      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/74/e1/1d/74e11dea-d0ef-e605-0566-c63dbc85f0ae/SINNERS_TommyGun_V_DD_KA_TT_2000x3000_300dpi_AR.jpg/2000x3000bb.jpg",
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1512642",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1512642/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/sinners/id1812671590?uo=2",
-      "priority": 131,
-      "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
-    },
-    {
-      "id": "movie:itunes:6834903688",
-      "tmdb_id": null,
-      "itunes_id": 6834903688,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Coyote vs. Acme",
-      "year": 2026,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": true,
-      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/cb/1d/1c/cb1d1c0a-f4e6-a7cb-094a-b33f9f0a550e/Coyote_vs_ACME_AR_portrait_2000x3000.png/2000x3000bb.jpg",
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/coyote-vs-acme/id6834903688?uo=2",
-      "priority": 120,
-      "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
-    },
-    {
-      "id": "movie:itunes:1743178051",
-      "tmdb_id": null,
-      "itunes_id": 1743178051,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Dune: Part Two",
-      "year": 2024,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": true,
-      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/67/33/ee/6733eea9-4bf9-ca69-6fee-ad394f2880dc/84d8fcb2-9a47-45ba-acd0-a5e491a93dc6_DUNE_PART2_INTL_ALT_LSR_V_DD_KA_TT_2000x3000_300dpi_AR-srgb.lsr/2000x3000bb.jpg",
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/dune-part-two/id1743178051?uo=2",
-      "priority": 120,
-      "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
-    },
-    {
-      "id": "movie:itunes:6823948773",
-      "tmdb_id": null,
-      "itunes_id": 6823948773,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Fall 2: Deadpoint",
-      "year": 2026,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": true,
-      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b5/a1/60/b5a1608d-d7da-7591-1441-bed051e4ce37/Fall2_Deadpoint_2x3_AR_2000x3000__U00281_U0029.jpg/2000x3000bb.jpg",
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/fall-2-deadpoint/id6823948773?uo=2",
-      "priority": 120,
-      "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
-    },
-    {
-      "id": "movie:itunes:1880810604",
-      "tmdb_id": null,
+      "id": "movie:tmdb:1729088",
+      "tmdb_id": 1729088,
       "itunes_id": 1880810604,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Project Hail Mary",
+      "title_ar": "Project Hail Mary | Watch Rocky Sleep",
+      "title_en": "Project Hail Mary | Watch Rocky Sleep",
       "year": 2026,
-      "popularity": 0,
+      "popularity": 0.8155,
       "missing": [
         "poster",
         "logo"
@@ -185,31 +104,32 @@
       "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ac/c6/1f/acc61f4f-c9b9-4c7c-3c4b-be76b46f72f5/2000x3000_ProjectHailMary_INTL_ar-001.jpg/2000x3000bb.jpg",
       "external_logo_url": null,
       "external_sources": [
+        "tmdb",
         "apple_itunes_sa"
       ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1729088",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1729088/images/posters",
       "apple_url": "https://itunes.apple.com/sa/movie/project-hail-mary/id1880810604?uo=2",
-      "priority": 120,
+      "priority": 130,
       "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
     },
     {
-      "id": "movie:itunes:6813244539",
+      "id": "movie:itunes:1791499088",
       "tmdb_id": null,
-      "itunes_id": 6813244539,
+      "itunes_id": 1791499088,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": null,
-      "title_en": "The Dog Stars",
-      "year": 2026,
+      "title_ar": "سونيك 3 الفيلم",
+      "title_en": "سونيك 3 الفيلم",
+      "year": 2024,
       "popularity": 0,
       "missing": [
         "poster",
         "logo"
       ],
       "external_arabic_artwork": true,
-      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/c3/c6/63/c3c6639f-37f9-e237-df0d-bf349a36ffa8/TheDogStars_AppleMovieCover2000x3000_ARABIC.jpg/2000x3000bb.jpg",
+      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8a/92/34/8a923470-b3f1-9fa7-8b14-a56bcf87d867/Sonic3_LB_2000x3000-srgb_U00281_U0029.lsr/2000x3000bb.jpg",
       "external_logo_url": null,
       "external_sources": [
         "apple_itunes_sa"
@@ -217,18 +137,18 @@
       "tmdb_checked": false,
       "tmdb_url": null,
       "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/the-dog-stars/id6813244539?uo=2",
+      "apple_url": "https://itunes.apple.com/sa/movie/%D8%B3%D9%88%D9%86%D9%8A%D9%83-3-%D8%A7%D9%84%D9%81%D9%8A%D9%84%D9%85/id1791499088?uo=2",
       "priority": 120,
       "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
     },
     {
-      "id": "movie:itunes:1721802678",
+      "id": "movie:itunes:1723011151",
       "tmdb_id": null,
-      "itunes_id": 1721802678,
+      "itunes_id": 1723011151,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": null,
-      "title_en": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "title_ar": "ونكا",
+      "title_en": "ونكا",
       "year": 2023,
       "popularity": 0,
       "missing": [
@@ -236,7 +156,7 @@
         "logo"
       ],
       "external_arabic_artwork": true,
-      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d5/80/68/d5806852-81f7-149f-01fb-67418d0a3f86/Hunger_Games_AppleTV_AR_2x3.jpg/2000x3000bb.jpg",
+      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/5c/2a/60/5c2a60fe-0584-dbef-c25c-4e484468a637/fb681800-9639-452a-a0a1-bf8ce22726a5_Wonka_STD_APO_V_DD_KA_TT_2000x3000_300dpi_AR-srgb.lsr/2000x3000bb.jpg",
       "external_logo_url": null,
       "external_sources": [
         "apple_itunes_sa"
@@ -244,63 +164,205 @@
       "tmdb_checked": false,
       "tmdb_url": null,
       "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/the-hunger-games-the-ballad-of-songbirds-snakes/id1721802678?uo=2",
+      "apple_url": "https://itunes.apple.com/sa/movie/%D9%88%D9%86%D9%83%D8%A7/id1723011151?uo=2",
       "priority": 120,
       "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
     },
     {
-      "id": "movie:itunes:6831639454",
-      "tmdb_id": null,
-      "itunes_id": 6831639454,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "The Weight",
-      "year": 2026,
-      "popularity": 0,
+      "id": "tv:tmdb:130853",
+      "tmdb_id": 130853,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.2qoep59s6qukjonprttysfs8x",
+      "media_type": "tv",
+      "title_ar": "Bad Monkey",
+      "title_en": "Bad Monkey",
+      "year": 2024,
+      "popularity": 119.3204,
       "missing": [
         "poster",
         "logo"
       ],
-      "external_arabic_artwork": true,
-      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2a/01/bc/2a01bcf6-bbfc-7cde-6de2-1b2d4d3a69c8/THE_WEIGHT_AR_AppleTV_Poster_2000x3000.png/2000x3000bb.jpg",
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
       "external_logo_url": null,
       "external_sources": [
-        "apple_itunes_sa"
+        "tmdb",
+        "apple_tv_sa"
       ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/the-weight/id6831639454?uo=2",
-      "priority": 120,
-      "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/130853",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/130853/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/bad-monkey/umc.cmc.2qoep59s6qukjonprttysfs8x?l=ar",
+      "priority": 110,
+      "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:itunes:6833593343",
-      "tmdb_id": null,
-      "itunes_id": 6833593343,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": "كلايفيس",
-      "title_en": "كلايفيس",
-      "year": 2026,
-      "popularity": 0,
+      "id": "tv:tmdb:95480",
+      "tmdb_id": 95480,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.2szz3fdt71tl1ulnbp8utgq5o",
+      "media_type": "tv",
+      "title_ar": "Slow Horses",
+      "title_en": "Slow Horses",
+      "year": 2022,
+      "popularity": 87.4937,
       "missing": [
         "poster",
         "logo"
       ],
-      "external_arabic_artwork": true,
-      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0f/1c/0e/0f1c0eeb-1347-57ae-9a07-29aa7d6d0386/Clayface_STD_PREM_V_KA_TT_2000x3000_300dpi_AR.jpg/2000x3000bb.jpg",
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
       "external_logo_url": null,
       "external_sources": [
-        "apple_itunes_sa"
+        "tmdb",
+        "apple_tv_sa"
       ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/%D9%83%D9%84%D8%A7%D9%8A%D9%81%D9%8A%D8%B3/id6833593343?uo=2",
-      "priority": 120,
-      "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/95480",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/95480/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o?l=ar",
+      "priority": 110,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "tv:tmdb:97546",
+      "tmdb_id": 97546,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.vtoh0mn0xn7t3c643xqonfzy",
+      "media_type": "tv",
+      "title_ar": "Ted Lasso",
+      "title_en": "Ted Lasso",
+      "year": 2020,
+      "popularity": 78.1562,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/97546",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/97546/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/ted-lasso/umc.cmc.vtoh0mn0xn7t3c643xqonfzy?l=ar",
+      "priority": 110,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "tv:tmdb:125988",
+      "tmdb_id": 125988,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.3yksgc857px0k0rqe5zd4jice",
+      "media_type": "tv",
+      "title_ar": "Silo",
+      "title_en": "Silo",
+      "year": 2023,
+      "popularity": 74.7083,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/125988",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/125988/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/silo/umc.cmc.3yksgc857px0k0rqe5zd4jice?l=ar",
+      "priority": 110,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "tv:tmdb:292741",
+      "tmdb_id": 292741,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.4cfsq1juke72zutv5xp0pw3rj",
+      "media_type": "tv",
+      "title_ar": "Nocturne",
+      "title_en": "Nocturne",
+      "year": 2026,
+      "popularity": 69.4655,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/292741",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/292741/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/nocturne/umc.cmc.4cfsq1juke72zutv5xp0pw3rj?l=ar",
+      "priority": 110,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "tv:tmdb:254630",
+      "tmdb_id": 254630,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.2xeasogpeiwbaegczytrdg1uh",
+      "media_type": "tv",
+      "title_ar": "12 12 12",
+      "title_en": "12 12 12",
+      "year": 2026,
+      "popularity": 48.7681,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/254630",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/254630/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh?l=ar",
+      "priority": 110,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "tv:tmdb:248830",
+      "tmdb_id": 248830,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.52w04zy67tiv11p8xvbc57wmc",
+      "media_type": "tv",
+      "title_ar": "Stick",
+      "title_en": "Stick",
+      "year": 2025,
+      "popularity": 44.7059,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/248830",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/248830/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/stick/umc.cmc.52w04zy67tiv11p8xvbc57wmc?l=ar",
+      "priority": 110,
+      "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
       "id": "tv:tmdb:90282",
@@ -311,7 +373,7 @@
       "title_ar": "The Morning Show",
       "title_en": "The Morning Show",
       "year": 2019,
-      "popularity": 30.6568,
+      "popularity": 36.5866,
       "missing": [
         "poster",
         "logo"
@@ -331,6 +393,62 @@
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
+      "id": "tv:tmdb:80752",
+      "tmdb_id": 80752,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.3s4mgg2y7h95fks9gnc4pw13m",
+      "media_type": "tv",
+      "title_ar": "See",
+      "title_en": "See",
+      "year": 2019,
+      "popularity": 36.3536,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/80752",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/80752/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/see/umc.cmc.3s4mgg2y7h95fks9gnc4pw13m?l=ar",
+      "priority": 110,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:841",
+      "tmdb_id": 841,
+      "itunes_id": 1591690366,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "Dune",
+      "title_en": "Dune",
+      "year": 1984,
+      "popularity": 24.9901,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/841",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/841/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/dune/id1591690366?uo=2",
+      "priority": 104,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
       "id": "tv:tmdb:198102",
       "tmdb_id": 198102,
       "itunes_id": null,
@@ -339,7 +457,7 @@
       "title_ar": "Hijack",
       "title_en": "Hijack",
       "year": 2023,
-      "popularity": 18.1739,
+      "popularity": 22.665,
       "missing": [
         "poster",
         "logo"
@@ -355,7 +473,63 @@
       "tmdb_url": "https://www.themoviedb.org/tv/198102",
       "tmdb_images_url": "https://www.themoviedb.org/tv/198102/images/posters",
       "apple_url": "https://tv.apple.com/sa/show/hijack/umc.cmc.1dg08zn0g3zx52hs8npoj5qe3?l=ar",
-      "priority": 98,
+      "priority": 102,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:950396",
+      "tmdb_id": 950396,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.26o403koqo2klixc0jtqy6tmc",
+      "media_type": "movie",
+      "title_ar": "The Gorge",
+      "title_en": "The Gorge",
+      "year": 2025,
+      "popularity": 19.5195,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/950396",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/950396/images/posters",
+      "apple_url": "https://tv.apple.com/sa/movie/the-gorge/umc.cmc.26o403koqo2klixc0jtqy6tmc?l=ar",
+      "priority": 99,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "tv:tmdb:155537",
+      "tmdb_id": 155537,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.30gx1y8nwthydkrvhqu156p3",
+      "media_type": "tv",
+      "title_ar": "Black Bird",
+      "title_en": "Black Bird",
+      "year": 2022,
+      "popularity": 19.2068,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/155537",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/155537/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/black-bird/umc.cmc.30gx1y8nwthydkrvhqu156p3?l=ar",
+      "priority": 99,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
@@ -387,62 +561,6 @@
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:tmdb:813",
-      "tmdb_id": 813,
-      "itunes_id": 566950511,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": "Airplane!",
-      "title_en": "Airplane!",
-      "year": 1980,
-      "popularity": 15.1784,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/813",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/813/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/airplane/id566950511?uo=2",
-      "priority": 95,
-      "reason": "ناقص على TMDB: البوستر والشعار"
-    },
-    {
-      "id": "movie:tmdb:1288069",
-      "tmdb_id": 1288069,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.6lic0hhuxkrbem0n29vzjopii",
-      "media_type": "movie",
-      "title_ar": "Tenzing",
-      "title_en": "Tenzing",
-      "year": 2026,
-      "popularity": 14.9058,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1288069",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1288069/images/posters",
-      "apple_url": "https://tv.apple.com/sa/movie/tenzing/umc.cmc.6lic0hhuxkrbem0n29vzjopii?l=ar",
-      "priority": 94,
-      "reason": "ناقص على TMDB: البوستر والشعار"
-    },
-    {
       "id": "movie:tmdb:1084409",
       "tmdb_id": 1084409,
       "itunes_id": 6849291915,
@@ -467,6 +585,62 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1084409",
       "tmdb_images_url": "https://www.themoviedb.org/movie/1084409/images/posters",
       "apple_url": "https://itunes.apple.com/sa/movie/a-talent-for-murder/id6849291915?uo=2",
+      "priority": 92,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:1280115",
+      "tmdb_id": 1280115,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.21vzhs44oeejdkoxenkcdmre0",
+      "media_type": "movie",
+      "title_ar": "Way of the Warrior Kid",
+      "title_en": "Way of the Warrior Kid",
+      "year": 2026,
+      "popularity": 12.3144,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1280115",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1280115/images/posters",
+      "apple_url": "https://tv.apple.com/sa/movie/way-of-the-warrior-kid/umc.cmc.21vzhs44oeejdkoxenkcdmre0?l=ar",
+      "priority": 92,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:1148365",
+      "tmdb_id": 1148365,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.31qa8j1tn2cnpyk3fx43w928d",
+      "media_type": "movie",
+      "title_ar": "Matchbox the Movie",
+      "title_en": "Matchbox the Movie",
+      "year": 2026,
+      "popularity": 12.0465,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1148365",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1148365/images/posters",
+      "apple_url": "https://tv.apple.com/sa/movie/matchbox-the-movie/umc.cmc.31qa8j1tn2cnpyk3fx43w928d?l=ar",
       "priority": 92,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
@@ -499,6 +673,34 @@
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
+      "id": "movie:tmdb:619979",
+      "tmdb_id": 619979,
+      "itunes_id": 1629498858,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "مياه عميقة",
+      "title_en": "Deep Water",
+      "year": 2022,
+      "popularity": 11.0692,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/619979",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/619979/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/deep-water/id1629498858?uo=2",
+      "priority": 91,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
       "id": "movie:tmdb:940009",
       "tmdb_id": 940009,
       "itunes_id": null,
@@ -507,7 +709,7 @@
       "title_ar": "راي غان",
       "title_en": "Ray Gunn",
       "year": 2026,
-      "popularity": 179.6299,
+      "popularity": 129.195,
       "missing": [
         "poster"
       ],
@@ -534,7 +736,7 @@
       "title_ar": "Greyhound",
       "title_en": "Greyhound",
       "year": 2020,
-      "popularity": 8.2272,
+      "popularity": 10.8722,
       "missing": [
         "poster",
         "logo"
@@ -550,6 +752,202 @@
       "tmdb_url": "https://www.themoviedb.org/movie/516486",
       "tmdb_images_url": "https://www.themoviedb.org/movie/516486/images/posters",
       "apple_url": "https://tv.apple.com/sa/movie/greyhound/umc.cmc.o5z5ztufuu3uv8lx7m0jcega?l=ar",
+      "priority": 90,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:1137844",
+      "tmdb_id": 1137844,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.shin43vzfoz3h4ggx41z8rf",
+      "media_type": "movie",
+      "title_ar": "Mayday",
+      "title_en": "Mayday",
+      "year": 2026,
+      "popularity": 10.7992,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1137844",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1137844/images/posters",
+      "apple_url": "https://tv.apple.com/sa/movie/mayday/umc.cmc.shin43vzfoz3h4ggx41z8rf?l=ar",
+      "priority": 90,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:10734",
+      "tmdb_id": 10734,
+      "itunes_id": 270092210,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "الهروب من ألكاتراز",
+      "title_en": "Escape from Alcatraz",
+      "year": 1979,
+      "popularity": 10.7707,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/10734",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/10734/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/escape-from-alcatraz/id270092210?uo=2",
+      "priority": 90,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:369885",
+      "tmdb_id": 369885,
+      "itunes_id": 1172058573,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "حليف",
+      "title_en": "Allied",
+      "year": 2016,
+      "popularity": 10.6687,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/369885",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/369885/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/allied/id1172058573?uo=2",
+      "priority": 90,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:1596303",
+      "tmdb_id": 1596303,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.3qvemsb6f04actuyzdporeelt",
+      "media_type": "movie",
+      "title_ar": "The Last First: Winter K2",
+      "title_en": "The Last First: Winter K2",
+      "year": 2026,
+      "popularity": 10.1486,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1596303",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1596303/images/posters",
+      "apple_url": "https://tv.apple.com/sa/movie/the-last-first-winter-k2/umc.cmc.3qvemsb6f04actuyzdporeelt?l=ar",
+      "priority": 90,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:9352",
+      "tmdb_id": 9352,
+      "itunes_id": 657273638,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "EuroTrip",
+      "title_en": "EuroTrip",
+      "year": 2004,
+      "popularity": 10.0842,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/9352",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/9352/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/eurotrip/id657273638?uo=2",
+      "priority": 90,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:877817",
+      "tmdb_id": 877817,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.c3xhu25rw4jxxxzq4oio6snu",
+      "media_type": "movie",
+      "title_ar": "Wolfs",
+      "title_en": "Wolfs",
+      "year": 2024,
+      "popularity": 9.0126,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/877817",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/877817/images/posters",
+      "apple_url": "https://tv.apple.com/sa/movie/wolfs/umc.cmc.c3xhu25rw4jxxxzq4oio6snu?l=ar",
+      "priority": 89,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:462",
+      "tmdb_id": 462,
+      "itunes_id": 553372786,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "Erin Brockovich",
+      "title_en": "Erin Brockovich",
+      "year": 2000,
+      "popularity": 8.0103,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/462",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/462/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/erin-brockovich/id553372786?uo=2",
       "priority": 88,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
@@ -582,15 +980,15 @@
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "tv:tmdb:312693",
-      "tmdb_id": 312693,
+      "id": "movie:tmdb:1236470",
+      "tmdb_id": 1236470,
       "itunes_id": null,
-      "appletv_id": "umc.cmc.6x0wb0zjilppb9tlwlva08izm",
-      "media_type": "tv",
-      "title_ar": "Small Prophets",
-      "title_en": "Small Prophets",
-      "year": 2026,
-      "popularity": 6.7735,
+      "appletv_id": "umc.cmc.4p7gv4trt1rt0kuiwzmitibiv",
+      "media_type": "movie",
+      "title_ar": "The Lost Bus",
+      "title_en": "The Lost Bus",
+      "year": 2025,
+      "popularity": 6.1406,
       "missing": [
         "poster",
         "logo"
@@ -603,22 +1001,22 @@
         "apple_tv_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/tv/312693",
-      "tmdb_images_url": "https://www.themoviedb.org/tv/312693/images/posters",
-      "apple_url": "https://tv.apple.com/sa/show/small-prophets/umc.cmc.6x0wb0zjilppb9tlwlva08izm?l=ar",
+      "tmdb_url": "https://www.themoviedb.org/movie/1236470",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1236470/images/posters",
+      "apple_url": "https://tv.apple.com/sa/movie/the-lost-bus/umc.cmc.4p7gv4trt1rt0kuiwzmitibiv?l=ar",
       "priority": 86,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:tmdb:257091",
-      "tmdb_id": 257091,
-      "itunes_id": 1029712484,
+      "id": "movie:tmdb:9315",
+      "tmdb_id": 9315,
+      "itunes_id": 656694901,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "Get Hard",
-      "title_en": "Get Hard",
-      "year": 2015,
-      "popularity": 5.3172,
+      "title_ar": "فلايت بلان",
+      "title_en": "Flightplan",
+      "year": 2005,
+      "popularity": 6.0778,
       "missing": [
         "poster",
         "logo"
@@ -631,22 +1029,22 @@
         "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/257091",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/257091/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/get-hard/id1029712484?uo=2",
-      "priority": 85,
+      "tmdb_url": "https://www.themoviedb.org/movie/9315",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/9315/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/flightplan/id656694901?uo=2",
+      "priority": 86,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:tmdb:520172",
-      "tmdb_id": 520172,
-      "itunes_id": 1541241320,
+      "id": "movie:tmdb:10141",
+      "tmdb_id": 10141,
+      "itunes_id": 826765683,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "أسعد موسم",
-      "title_en": "Happiest Season",
-      "year": 2020,
-      "popularity": 5.2731,
+      "title_ar": "Dirty Rotten Scoundrels",
+      "title_en": "Dirty Rotten Scoundrels",
+      "year": 1988,
+      "popularity": 5.4032,
       "missing": [
         "poster",
         "logo"
@@ -659,9 +1057,9 @@
         "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/520172",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/520172/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/happiest-season/id1541241320?uo=2",
+      "tmdb_url": "https://www.themoviedb.org/movie/10141",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/10141/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/dirty-rotten-scoundrels/id826765683?uo=2",
       "priority": 85,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
@@ -674,7 +1072,7 @@
       "title_ar": "Awkwafina: The Unlikely Cook",
       "title_en": "Awkwafina: The Unlikely Cook",
       "year": 2026,
-      "popularity": 4.7897,
+      "popularity": 4.8367,
       "missing": [
         "poster",
         "logo"
@@ -694,15 +1092,43 @@
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:tmdb:34745",
-      "tmdb_id": 34745,
-      "itunes_id": 599177836,
+      "id": "tv:tmdb:291361",
+      "tmdb_id": 291361,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.2yhce9h11ctctdi23b29k1ek3",
+      "media_type": "tv",
+      "title_ar": "Knife Edge: Chasing Michelin Stars",
+      "title_en": "Knife Edge: Chasing Michelin Stars",
+      "year": 2025,
+      "popularity": 3.5412,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/291361",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/291361/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/knife-edge-chasing-michelin-stars/umc.cmc.2yhce9h11ctctdi23b29k1ek3?l=ar",
+      "priority": 83,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:14177",
+      "tmdb_id": 14177,
+      "itunes_id": 268726828,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "Catch Me... If You Can",
-      "title_en": "Catch Me... If You Can",
-      "year": 1989,
-      "popularity": 1.1029,
+      "title_ar": "Beauty Shop",
+      "title_en": "Beauty Shop",
+      "year": 2005,
+      "popularity": 2.6448,
       "missing": [
         "poster",
         "logo"
@@ -715,22 +1141,78 @@
         "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/34745",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/34745/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/catch-me-if-you-can/id599177836?uo=2",
+      "tmdb_url": "https://www.themoviedb.org/movie/14177",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/14177/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/beauty-shop/id268726828?uo=2",
+      "priority": 82,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:316002",
+      "tmdb_id": 316002,
+      "itunes_id": 1022750042,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "Accidental Love",
+      "title_en": "Accidental Love",
+      "year": 2015,
+      "popularity": 2.613,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/316002",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/316002/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/accidental-love/id1022750042?uo=2",
+      "priority": 82,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:1660588",
+      "tmdb_id": 1660588,
+      "itunes_id": 776878486,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "Capturing Captain Phillips",
+      "title_en": "Capturing Captain Phillips",
+      "year": 2014,
+      "popularity": 1.4371,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1660588",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1660588/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/captain-phillips/id776878486?uo=2",
       "priority": 81,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:tmdb:473941",
-      "tmdb_id": 473941,
-      "itunes_id": 1104012532,
+      "id": "movie:tmdb:602411",
+      "tmdb_id": 602411,
+      "itunes_id": 1463917553,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "Captain America: Civil War Re-enactors",
-      "title_en": "Captain America: Civil War Re-enactors",
-      "year": 2016,
-      "popularity": 0.9371,
+      "title_ar": "Adventures of Aladdin",
+      "title_en": "Adventures of Aladdin",
+      "year": 2019,
+      "popularity": 0.9539,
       "missing": [
         "poster",
         "logo"
@@ -743,22 +1225,22 @@
         "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/473941",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/473941/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/captain-america-civil-war/id1104012532?uo=2",
+      "tmdb_url": "https://www.themoviedb.org/movie/602411",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/602411/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/aladdin/id1463917553?uo=2",
       "priority": 80,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:tmdb:1676498",
-      "tmdb_id": 1676498,
-      "itunes_id": 6800082980,
+      "id": "movie:tmdb:581012",
+      "tmdb_id": 581012,
+      "itunes_id": 1454015430,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "The Gymnasts of Fisherman Colony",
-      "title_en": "The Gymnasts of Fisherman Colony",
-      "year": 2026,
-      "popularity": 0.5246,
+      "title_ar": "The Green Book: Guide to Freedom",
+      "title_en": "The Green Book: Guide to Freedom",
+      "year": 2019,
+      "popularity": 0.9257,
       "missing": [
         "poster",
         "logo"
@@ -771,9 +1253,149 @@
         "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1676498",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1676498/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/colony/id6800082980?uo=2",
+      "tmdb_url": "https://www.themoviedb.org/movie/581012",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/581012/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/green-book/id1454015430?uo=2",
+      "priority": 80,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:472349",
+      "tmdb_id": 472349,
+      "itunes_id": 1210164545,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "Arrival",
+      "title_en": "Arrival",
+      "year": 2016,
+      "popularity": 0.601,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/472349",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/472349/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/arrival/id1210164545?uo=2",
+      "priority": 80,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:623745",
+      "tmdb_id": 623745,
+      "itunes_id": 1499927976,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "Bloodshot Heart",
+      "title_en": "Bloodshot Heart",
+      "year": 2020,
+      "popularity": 0.2889,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/623745",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/623745/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/bloodshot/id1499927976?uo=2",
+      "priority": 80,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:1498660",
+      "tmdb_id": 1498660,
+      "itunes_id": 1449247117,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "The Making of Annihilation",
+      "title_en": "The Making of Annihilation",
+      "year": 2018,
+      "popularity": 0.2569,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1498660",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1498660/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/annihilation/id1449247117?uo=2",
+      "priority": 80,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:1062853",
+      "tmdb_id": 1062853,
+      "itunes_id": 635094105,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "Django Unchained: Reimagining The Spaghetti Western: A Making-Of Documentary",
+      "title_en": "Django Unchained: Reimagining The Spaghetti Western: A Making-Of Documentary",
+      "year": 2013,
+      "popularity": 0.0954,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1062853",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1062853/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/django-unchained/id635094105?uo=2",
+      "priority": 80,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:283304",
+      "tmdb_id": 283304,
+      "itunes_id": 272819260,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "Eyes Wide Shut Masks",
+      "title_en": "Eyes Wide Shut Masks",
+      "year": 2014,
+      "popularity": 0.0934,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/283304",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/283304/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/eyes-wide-shut/id272819260?uo=2",
       "priority": 80,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
@@ -814,7 +1436,7 @@
       "title_ar": "مغامرات كليف بوث",
       "title_en": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "year": 2026,
-      "popularity": 196.8853,
+      "popularity": 232.0608,
       "missing": [
         "logo"
       ],
@@ -833,33 +1455,6 @@
       "reason": "ناقص على TMDB: الشعار"
     },
     {
-      "id": "movie:tmdb:1145110",
-      "tmdb_id": 1145110,
-      "itunes_id": null,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": "الملك",
-      "title_en": "King",
-      "year": 2026,
-      "popularity": 169.4161,
-      "missing": [
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1145110",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1145110/images/posters",
-      "apple_url": null,
-      "priority": 70,
-      "reason": "ناقص على TMDB: الشعار"
-    },
-    {
       "id": "movie:tmdb:1260649",
       "tmdb_id": 1260649,
       "itunes_id": null,
@@ -868,7 +1463,7 @@
       "title_ar": "جومانجي: عالم مفتوح",
       "title_en": "Jumanji: Open World",
       "year": 2026,
-      "popularity": 131.7209,
+      "popularity": 215.5402,
       "missing": [
         "logo"
       ],
@@ -882,6 +1477,33 @@
       "tmdb_checked": true,
       "tmdb_url": "https://www.themoviedb.org/movie/1260649",
       "tmdb_images_url": "https://www.themoviedb.org/movie/1260649/images/posters",
+      "apple_url": null,
+      "priority": 70,
+      "reason": "ناقص على TMDB: الشعار"
+    },
+    {
+      "id": "movie:tmdb:1145110",
+      "tmdb_id": 1145110,
+      "itunes_id": null,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "كينغ",
+      "title_en": "King",
+      "year": 2026,
+      "popularity": 200.0764,
+      "missing": [
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1145110",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1145110/images/posters",
       "apple_url": null,
       "priority": 70,
       "reason": "ناقص على TMDB: الشعار"
@@ -914,95 +1536,14 @@
       "reason": "ناقص على TMDB: الشعار"
     },
     {
-      "id": "movie:tmdb:1579433",
-      "tmdb_id": 1579433,
-      "itunes_id": null,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": "크로스 2",
-      "title_en": "Mission: Cross 2",
-      "year": 2026,
-      "popularity": 54.6216,
-      "missing": [
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1579433",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1579433/images/posters",
-      "apple_url": null,
-      "priority": 70,
-      "reason": "ناقص على TMDB: الشعار"
-    },
-    {
-      "id": "tv:appletv:umc.cmc.2xeasogpeiwbaegczytrdg1uh",
+      "id": "movie:itunes:299020164",
       "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.2xeasogpeiwbaegczytrdg1uh",
-      "media_type": "tv",
-      "title_ar": null,
-      "title_en": "12 12 12",
-      "year": 2026,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "tv:appletv:umc.cmc.2qoep59s6qukjonprttysfs8x",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.2qoep59s6qukjonprttysfs8x",
-      "media_type": "tv",
-      "title_ar": null,
-      "title_en": "Bad Monkey",
-      "year": 2024,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/show/bad-monkey/umc.cmc.2qoep59s6qukjonprttysfs8x?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:itunes:875149353",
-      "tmdb_id": null,
-      "itunes_id": 875149353,
+      "itunes_id": 299020164,
       "appletv_id": null,
       "media_type": "movie",
       "title_ar": null,
-      "title_en": "Braveheart",
-      "year": 1995,
+      "title_en": "12 Angry Men (1957)",
+      "year": 1957,
       "popularity": 0,
       "missing": [
         "poster",
@@ -1017,369 +1558,18 @@
       "tmdb_checked": false,
       "tmdb_url": null,
       "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/braveheart/id875149353?uo=2",
+      "apple_url": "https://itunes.apple.com/sa/movie/12-angry-men-1957/id299020164?uo=2",
       "priority": 70,
       "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
     },
     {
-      "id": "tv:appletv:umc.cmc.17g1y5mzqp92sc0ge1c0hdorg",
+      "id": "movie:itunes:1459652710",
       "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.17g1y5mzqp92sc0ge1c0hdorg",
-      "media_type": "tv",
-      "title_ar": null,
-      "title_en": "Brothers",
-      "year": 2026,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/show/brothers/umc.cmc.17g1y5mzqp92sc0ge1c0hdorg?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:itunes:1629498858",
-      "tmdb_id": null,
-      "itunes_id": 1629498858,
+      "itunes_id": 1459652710,
       "appletv_id": null,
       "media_type": "movie",
       "title_ar": null,
-      "title_en": "Deep Water",
-      "year": 2022,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/deep-water/id1629498858?uo=2",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:itunes:1591690366",
-      "tmdb_id": null,
-      "itunes_id": 1591690366,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Dune",
-      "year": 2021,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/dune/id1591690366?uo=2",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:itunes:1506792153",
-      "tmdb_id": null,
-      "itunes_id": 1506792153,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Escape from Pretoria (Unrated Edition)",
-      "year": 2020,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/escape-from-pretoria-unrated-edition/id1506792153?uo=2",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:itunes:272819260",
-      "tmdb_id": null,
-      "itunes_id": 272819260,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Eyes Wide Shut",
-      "year": 2017,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/eyes-wide-shut/id272819260?uo=2",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:appletv:umc.cmc.3t6dvnnr87zwd4wmvpdx5came",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.3t6dvnnr87zwd4wmvpdx5came",
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "F1 The Movie",
-      "year": 2025,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/movie/f1-the-movie/umc.cmc.3t6dvnnr87zwd4wmvpdx5came?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:itunes:1348407955",
-      "tmdb_id": null,
-      "itunes_id": 1348407955,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Game Night (2018)",
-      "year": 2018,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/game-night-2018/id1348407955?uo=2",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:itunes:314918278",
-      "tmdb_id": null,
-      "itunes_id": 314918278,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Harry Potter and the Philosopher's Stone",
-      "year": 2001,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/harry-potter-and-the-philosophers-stone/id314918278?uo=2",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:itunes:6815781125",
-      "tmdb_id": null,
-      "itunes_id": 6815781125,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Heart of the Beast",
-      "year": 2026,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/heart-of-the-beast/id6815781125?uo=2",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:appletv:umc.cmc.5w6fq1u39v7ozsdv3jkx0nrfs",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.5w6fq1u39v7ozsdv3jkx0nrfs",
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Luck",
-      "year": 2022,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/movie/luck/umc.cmc.5w6fq1u39v7ozsdv3jkx0nrfs?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:appletv:umc.cmc.31qa8j1tn2cnpyk3fx43w928d",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.31qa8j1tn2cnpyk3fx43w928d",
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Matchbox The Movie",
-      "year": 2026,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/movie/matchbox-the-movie/umc.cmc.31qa8j1tn2cnpyk3fx43w928d?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:appletv:umc.cmc.shin43vzfoz3h4ggx41z8rf",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.shin43vzfoz3h4ggx41z8rf",
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Mayday",
-      "year": 2026,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/movie/mayday/umc.cmc.shin43vzfoz3h4ggx41z8rf?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "tv:appletv:umc.cmc.4cfsq1juke72zutv5xp0pw3rj",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.4cfsq1juke72zutv5xp0pw3rj",
-      "media_type": "tv",
-      "title_ar": null,
-      "title_en": "Nocturne",
-      "year": 2026,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/show/nocturne/umc.cmc.4cfsq1juke72zutv5xp0pw3rj?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "tv:appletv:umc.cmc.3s4mgg2y7h95fks9gnc4pw13m",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.3s4mgg2y7h95fks9gnc4pw13m",
-      "media_type": "tv",
-      "title_ar": null,
-      "title_en": "See",
+      "title_en": "After (Unrated)",
       "year": 2019,
       "popularity": 0,
       "missing": [
@@ -1390,268 +1580,52 @@
       "external_poster_url": null,
       "external_logo_url": null,
       "external_sources": [
-        "apple_tv_sa"
+        "apple_itunes_sa"
       ],
       "tmdb_checked": false,
       "tmdb_url": null,
       "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/show/see/umc.cmc.3s4mgg2y7h95fks9gnc4pw13m?l=ar",
+      "apple_url": "https://itunes.apple.com/sa/movie/after-unrated/id1459652710?uo=2",
       "priority": 70,
       "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
     },
     {
-      "id": "tv:appletv:umc.cmc.1srk2goyh2q2zdxcx605w8vtx",
+      "id": "movie:itunes:1001624535",
       "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.1srk2goyh2q2zdxcx605w8vtx",
-      "media_type": "tv",
-      "title_ar": null,
-      "title_en": "Severance",
-      "year": 2022,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/show/severance/umc.cmc.1srk2goyh2q2zdxcx605w8vtx?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "tv:appletv:umc.cmc.3yksgc857px0k0rqe5zd4jice",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.3yksgc857px0k0rqe5zd4jice",
-      "media_type": "tv",
-      "title_ar": null,
-      "title_en": "Silo",
-      "year": 2023,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/show/silo/umc.cmc.3yksgc857px0k0rqe5zd4jice?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "tv:appletv:umc.cmc.2szz3fdt71tl1ulnbp8utgq5o",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.2szz3fdt71tl1ulnbp8utgq5o",
-      "media_type": "tv",
-      "title_ar": null,
-      "title_en": "Slow Horses",
-      "year": 2051,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "tv:appletv:umc.cmc.52w04zy67tiv11p8xvbc57wmc",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.52w04zy67tiv11p8xvbc57wmc",
-      "media_type": "tv",
-      "title_ar": null,
-      "title_en": "Stick",
-      "year": 2025,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/show/stick/umc.cmc.52w04zy67tiv11p8xvbc57wmc?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "tv:appletv:umc.cmc.vtoh0mn0xn7t3c643xqonfzy",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.vtoh0mn0xn7t3c643xqonfzy",
-      "media_type": "tv",
-      "title_ar": null,
-      "title_en": "Ted Lasso",
-      "year": 2020,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/show/ted-lasso/umc.cmc.vtoh0mn0xn7t3c643xqonfzy?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:appletv:umc.cmc.26o403koqo2klixc0jtqy6tmc",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.26o403koqo2klixc0jtqy6tmc",
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "The Gorge",
-      "year": 2025,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/movie/the-gorge/umc.cmc.26o403koqo2klixc0jtqy6tmc?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:appletv:umc.cmc.4p7gv4trt1rt0kuiwzmitibiv",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.4p7gv4trt1rt0kuiwzmitibiv",
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "The Lost Bus",
-      "year": 2025,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/movie/the-lost-bus/umc.cmc.4p7gv4trt1rt0kuiwzmitibiv?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:appletv:umc.cmc.21vzhs44oeejdkoxenkcdmre0",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.21vzhs44oeejdkoxenkcdmre0",
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Way of the Warrior Kid",
-      "year": 1945,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/movie/way-of-the-warrior-kid/umc.cmc.21vzhs44oeejdkoxenkcdmre0?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:appletv:umc.cmc.c3xhu25rw4jxxxzq4oio6snu",
-      "tmdb_id": null,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.c3xhu25rw4jxxxzq4oio6snu",
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Wolfs",
-      "year": 2024,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://tv.apple.com/sa/movie/wolfs/umc.cmc.c3xhu25rw4jxxxzq4oio6snu?l=ar",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:tmdb:398818",
-      "tmdb_id": 398818,
-      "itunes_id": 1300348171,
+      "itunes_id": 1001624535,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "نادني باسمك",
-      "title_en": "Call Me by Your Name",
-      "year": 2017,
-      "popularity": 17.8903,
+      "title_ar": null,
+      "title_en": "Focus (2015)",
+      "year": 2015,
+      "popularity": 0,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": false,
+      "tmdb_url": null,
+      "tmdb_images_url": null,
+      "apple_url": "https://itunes.apple.com/sa/movie/focus-2015/id1001624535?uo=2",
+      "priority": 70,
+      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:157350",
+      "tmdb_id": 157350,
+      "itunes_id": 834328078,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "المختلفة",
+      "title_en": "Divergent",
+      "year": 2014,
+      "popularity": 13.5678,
       "missing": [
         "logo"
       ],
@@ -1663,22 +1637,22 @@
         "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/398818",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/398818/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/call-me-by-your-name/id1300348171?uo=2",
-      "priority": 57,
+      "tmdb_url": "https://www.themoviedb.org/movie/157350",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/157350/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/divergent/id834328078?uo=2",
+      "priority": 53,
       "reason": "ناقص على TMDB: الشعار"
     },
     {
-      "id": "movie:tmdb:4347",
-      "tmdb_id": 4347,
-      "itunes_id": 276437300,
+      "id": "movie:tmdb:251516",
+      "tmdb_id": 251516,
+      "itunes_id": 1001606163,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "تعويض",
-      "title_en": "Atonement",
-      "year": 2007,
-      "popularity": 10.1698,
+      "title_ar": "Kung Fury",
+      "title_en": "Kung Fury",
+      "year": 2015,
+      "popularity": 2.5459,
       "missing": [
         "logo"
       ],
@@ -1690,10 +1664,10 @@
         "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/4347",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/4347/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/atonement/id276437300?uo=2",
-      "priority": 50,
+      "tmdb_url": "https://www.themoviedb.org/movie/251516",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/251516/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/fury/id1001606163?uo=2",
+      "priority": 42,
       "reason": "ناقص على TMDB: الشعار"
     }
   ]

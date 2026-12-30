@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T11:01:01Z",
+  "last_updated": "2026-12-30T10:49:28Z",
   "tmdb_enabled": true,
   "sources": [
     "tmdb",
@@ -9,12 +9,12 @@
   "total_titles": 80,
   "movies": 64,
   "tv_shows": 16,
-  "arabic_poster_coverage": 36,
-  "arabic_logo_coverage": 19,
-  "arabic_poster_coverage_pct": 45.0,
-  "arabic_logo_coverage_pct": 23.8,
-  "complete_titles": 18,
-  "gaps_count": 62,
-  "external_arabic_artwork": 12,
+  "arabic_poster_coverage": 32,
+  "arabic_logo_coverage": 21,
+  "arabic_poster_coverage_pct": 40.0,
+  "arabic_logo_coverage_pct": 26.2,
+  "complete_titles": 20,
+  "gaps_count": 60,
+  "external_arabic_artwork": 11,
   "mode": "tmdb+apple"
 }
