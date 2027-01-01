@@ -1,6 +1,6 @@
 {
-  "fingerprint": "96729398b4d4e0fe5cf3837c237affbd85f5716a170634fbdeaa5b6ad6984492",
-  "last_run": "2026-12-31T10:59:16Z",
+  "fingerprint": "5cb0712d4ffef55ff466d076a85e54914e33c9e20eef9ce7100d54d6f847b545",
+  "last_run": "2027-01-01T11:08:48Z",
   "tmdb_enabled": true,
   "titles": {
     "itunes:6844176283": {
@@ -1918,45 +1918,50 @@
       }
     },
     "itunes:984212442": {
-      "scanned_at": "2026-12-26T23:43:19Z",
+      "scanned_at": "2027-01-01T11:08:21Z",
       "entry": {
-        "id": "movie:itunes:984212442",
+        "id": "movie:tmdb:99861",
         "media_type": "movie",
-        "tmdb_id": null,
+        "tmdb_id": 99861,
         "itunes_id": 984212442,
         "appletv_id": null,
-        "title_ar": null,
+        "title_ar": "المنتقمون: عهد الترون",
         "title_en": "Avengers: Age of Ultron",
         "year": 2015,
-        "popularity": 0,
-        "tmdb_url": null,
-        "tmdb_images_url": null,
-        "tmdb_upload_url": null,
-        "tmdb_logo_images_url": null,
+        "popularity": 41.4447,
+        "tmdb_url": "https://www.themoviedb.org/movie/99861",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/99861/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/99861/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/99861/images/logos",
         "apple_url": "https://itunes.apple.com/sa/movie/avengers-age-of-ultron/id984212442?uo=2",
         "sources": [
+          "tmdb",
           "apple_itunes_sa"
         ],
         "tmdb": {
           "arabic_poster": {
-            "available": false,
-            "count": 0,
-            "width": null,
-            "height": null,
-            "vote_average": null,
-            "url": null,
-            "source": "tmdb",
-            "language": null
+            "available": true,
+            "count": 3,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": 3.334,
+            "vote_count": 1,
+            "file_path": "/aDQ9lv1eNAlnX0e1iW8WGFks0Av.jpg",
+            "url": "https://image.tmdb.org/t/p/original/aDQ9lv1eNAlnX0e1iW8WGFks0Av.jpg",
+            "language": "ar",
+            "source": "tmdb"
           },
           "arabic_logo": {
-            "available": false,
-            "count": 0,
-            "width": null,
-            "height": null,
-            "vote_average": null,
-            "url": null,
-            "source": "tmdb",
-            "language": null
+            "available": true,
+            "count": 1,
+            "width": 1990,
+            "height": 722,
+            "vote_average": 0.0,
+            "vote_count": 0,
+            "file_path": "/zLidZTl3D979ZRwUVDKuNqPJbnD.png",
+            "url": "https://image.tmdb.org/t/p/original/zLidZTl3D979ZRwUVDKuNqPJbnD.png",
+            "language": "ar",
+            "source": "tmdb"
           },
           "arabic_backdrop": {
             "available": false,
@@ -1964,9 +1969,10 @@
             "width": null,
             "height": null,
             "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
             "url": null,
-            "source": "tmdb",
-            "language": null
+            "language": "ar"
           }
         },
         "external": {
@@ -2004,24 +2010,28 @@
           "raw_logo_url": null
         },
         "arabic_poster": {
-          "available": false,
-          "count": 0,
+          "available": true,
+          "count": 3,
           "width": 2000,
           "height": 3000,
-          "vote_average": null,
-          "url": null,
-          "source": "apple_itunes_sa",
-          "language": null
+          "vote_average": 3.334,
+          "vote_count": 1,
+          "file_path": "/aDQ9lv1eNAlnX0e1iW8WGFks0Av.jpg",
+          "url": "https://image.tmdb.org/t/p/original/aDQ9lv1eNAlnX0e1iW8WGFks0Av.jpg",
+          "language": "ar",
+          "source": "tmdb"
         },
         "arabic_logo": {
-          "available": false,
-          "count": 0,
-          "width": null,
-          "height": null,
-          "vote_average": null,
-          "url": null,
-          "source": "apple_itunes_sa",
-          "language": null
+          "available": true,
+          "count": 1,
+          "width": 1990,
+          "height": 722,
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "file_path": "/zLidZTl3D979ZRwUVDKuNqPJbnD.png",
+          "url": "https://image.tmdb.org/t/p/original/zLidZTl3D979ZRwUVDKuNqPJbnD.png",
+          "language": "ar",
+          "source": "tmdb"
         },
         "arabic_backdrop": {
           "available": false,
@@ -2033,11 +2043,11 @@
           "source": "apple_itunes_sa",
           "language": null
         },
-        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video62/v4/1d/7c/ed/1d7ced8e-8229-143f-3848-75e1226542ff/mzm.grlbvfbc.jpg/2000x3000bb.jpg",
-        "display_logo_url": null,
-        "updated_at": "2026-12-26T23:43:19Z",
-        "status": "no_arabic_artwork",
-        "status_ar": "بدون عمل فني عربي"
+        "display_poster_url": "https://image.tmdb.org/t/p/original/aDQ9lv1eNAlnX0e1iW8WGFks0Av.jpg",
+        "display_logo_url": "https://image.tmdb.org/t/p/original/zLidZTl3D979ZRwUVDKuNqPJbnD.png",
+        "updated_at": "2027-01-01T11:08:21Z",
+        "status": "complete",
+        "status_ar": "مكتمل"
       }
     },
     "itunes:1374766973": {
@@ -2174,45 +2184,50 @@
       }
     },
     "itunes:875149353": {
-      "scanned_at": "2026-12-26T23:43:19Z",
+      "scanned_at": "2027-01-01T11:08:24Z",
       "entry": {
-        "id": "movie:itunes:875149353",
+        "id": "movie:tmdb:197",
         "media_type": "movie",
-        "tmdb_id": null,
+        "tmdb_id": 197,
         "itunes_id": 875149353,
         "appletv_id": null,
-        "title_ar": null,
+        "title_ar": "قلب شجاع",
         "title_en": "Braveheart",
         "year": 1995,
-        "popularity": 0,
-        "tmdb_url": null,
-        "tmdb_images_url": null,
-        "tmdb_upload_url": null,
-        "tmdb_logo_images_url": null,
+        "popularity": 18.418,
+        "tmdb_url": "https://www.themoviedb.org/movie/197",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/197/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/197/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/197/images/logos",
         "apple_url": "https://itunes.apple.com/sa/movie/braveheart/id875149353?uo=2",
         "sources": [
+          "tmdb",
           "apple_itunes_sa"
         ],
         "tmdb": {
           "arabic_poster": {
-            "available": false,
-            "count": 0,
-            "width": null,
-            "height": null,
-            "vote_average": null,
-            "url": null,
-            "source": "tmdb",
-            "language": null
+            "available": true,
+            "count": 1,
+            "width": 1000,
+            "height": 1426,
+            "vote_average": 0.0,
+            "vote_count": 0,
+            "file_path": "/yiUJTWwyw55Lb1RRQWwrgDDW5Xy.jpg",
+            "url": "https://image.tmdb.org/t/p/original/yiUJTWwyw55Lb1RRQWwrgDDW5Xy.jpg",
+            "language": "ar",
+            "source": "tmdb"
           },
           "arabic_logo": {
-            "available": false,
-            "count": 0,
-            "width": null,
-            "height": null,
-            "vote_average": null,
-            "url": null,
-            "source": "tmdb",
-            "language": null
+            "available": true,
+            "count": 1,
+            "width": 1826,
+            "height": 413,
+            "vote_average": 0.0,
+            "vote_count": 0,
+            "file_path": "/cSIQYsoyU3aS2UOmE5upiw9FbhW.png",
+            "url": "https://image.tmdb.org/t/p/original/cSIQYsoyU3aS2UOmE5upiw9FbhW.png",
+            "language": "ar",
+            "source": "tmdb"
           },
           "arabic_backdrop": {
             "available": false,
@@ -2220,9 +2235,10 @@
             "width": null,
             "height": null,
             "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
             "url": null,
-            "source": "tmdb",
-            "language": null
+            "language": "ar"
           }
         },
         "external": {
@@ -2260,24 +2276,28 @@
           "raw_logo_url": null
         },
         "arabic_poster": {
-          "available": false,
-          "count": 0,
-          "width": 2000,
-          "height": 3000,
-          "vote_average": null,
-          "url": null,
-          "source": "apple_itunes_sa",
-          "language": null
+          "available": true,
+          "count": 1,
+          "width": 1000,
+          "height": 1426,
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "file_path": "/yiUJTWwyw55Lb1RRQWwrgDDW5Xy.jpg",
+          "url": "https://image.tmdb.org/t/p/original/yiUJTWwyw55Lb1RRQWwrgDDW5Xy.jpg",
+          "language": "ar",
+          "source": "tmdb"
         },
         "arabic_logo": {
-          "available": false,
-          "count": 0,
-          "width": null,
-          "height": null,
-          "vote_average": null,
-          "url": null,
-          "source": "apple_itunes_sa",
-          "language": null
+          "available": true,
+          "count": 1,
+          "width": 1826,
+          "height": 413,
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "file_path": "/cSIQYsoyU3aS2UOmE5upiw9FbhW.png",
+          "url": "https://image.tmdb.org/t/p/original/cSIQYsoyU3aS2UOmE5upiw9FbhW.png",
+          "language": "ar",
+          "source": "tmdb"
         },
         "arabic_backdrop": {
           "available": false,
@@ -2289,11 +2309,11 @@
           "source": "apple_itunes_sa",
           "language": null
         },
-        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/8a/76/ae/8a76aee8-608a-c761-02e5-d67fcb214877/posterart_EN.jpg/2000x3000bb.jpg",
-        "display_logo_url": null,
-        "updated_at": "2026-12-26T23:43:19Z",
-        "status": "no_arabic_artwork",
-        "status_ar": "بدون عمل فني عربي"
+        "display_poster_url": "https://image.tmdb.org/t/p/original/yiUJTWwyw55Lb1RRQWwrgDDW5Xy.jpg",
+        "display_logo_url": "https://image.tmdb.org/t/p/original/cSIQYsoyU3aS2UOmE5upiw9FbhW.png",
+        "updated_at": "2027-01-01T11:08:24Z",
+        "status": "complete",
+        "status_ar": "مكتمل"
       }
     },
     "itunes:1629498858": {
@@ -3047,23 +3067,24 @@
       }
     },
     "itunes:1896829195": {
-      "scanned_at": "2026-12-26T23:43:19Z",
+      "scanned_at": "2027-01-01T11:08:33Z",
       "entry": {
-        "id": "movie:itunes:1896829195",
+        "id": "movie:tmdb:1545909",
         "media_type": "movie",
-        "tmdb_id": null,
+        "tmdb_id": 1545909,
         "itunes_id": 1896829195,
         "appletv_id": null,
-        "title_ar": null,
+        "title_ar": "Goat",
         "title_en": "Goat",
-        "year": 2026,
-        "popularity": 0,
-        "tmdb_url": null,
-        "tmdb_images_url": null,
-        "tmdb_upload_url": null,
-        "tmdb_logo_images_url": null,
+        "year": 2025,
+        "popularity": 1.1871,
+        "tmdb_url": "https://www.themoviedb.org/movie/1545909",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/1545909/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/1545909/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/1545909/images/logos",
         "apple_url": "https://itunes.apple.com/sa/movie/goat/id1896829195?uo=2",
         "sources": [
+          "tmdb",
           "apple_itunes_sa"
         ],
         "tmdb": {
@@ -3073,9 +3094,10 @@
             "width": null,
             "height": null,
             "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
             "url": null,
-            "source": "tmdb",
-            "language": null
+            "language": "ar"
           },
           "arabic_logo": {
             "available": false,
@@ -3083,9 +3105,10 @@
             "width": null,
             "height": null,
             "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
             "url": null,
-            "source": "tmdb",
-            "language": null
+            "language": "ar"
           },
           "arabic_backdrop": {
             "available": false,
@@ -3093,9 +3116,10 @@
             "width": null,
             "height": null,
             "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
             "url": null,
-            "source": "tmdb",
-            "language": null
+            "language": "ar"
           }
         },
         "external": {
@@ -3164,9 +3188,9 @@
         },
         "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/be/f4/43/bef44363-ca91-adb8-7c2d-9d2c51cac633/SPE_GOAT_TH_MiddleEast_WW_ARTWORK_EN-US_2000x3000_3U6QFC000008GF.jpg/2000x3000bb.jpg",
         "display_logo_url": null,
-        "updated_at": "2026-12-26T23:43:19Z",
-        "status": "no_arabic_artwork",
-        "status_ar": "بدون عمل فني عربي"
+        "updated_at": "2027-01-01T11:08:33Z",
+        "status": "missing_tmdb",
+        "status_ar": "ناقص على TMDB"
       }
     },
     "itunes:975726791": {
@@ -10085,7 +10109,7 @@
       }
     },
     "tmdb:movie:791523": {
-      "scanned_at": "2026-12-27T01:09:16Z",
+      "scanned_at": "2027-01-01T11:08:48Z",
       "entry": {
         "id": "movie:tmdb:791523",
         "media_type": "movie",
@@ -10095,7 +10119,7 @@
         "title_ar": "وايلدوود",
         "title_en": "Wildwood",
         "year": 2026,
-        "popularity": 66.3961,
+        "popularity": 69.737,
         "tmdb_url": "https://www.themoviedb.org/movie/791523",
         "tmdb_images_url": "https://www.themoviedb.org/movie/791523/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/791523/images/posters",
@@ -10212,7 +10236,7 @@
         },
         "display_poster_url": "https://image.tmdb.org/t/p/original/oUzqytDaDFxZriDIZky06kAko6h.jpg",
         "display_logo_url": "https://image.tmdb.org/t/p/original/q0s45jvP1YJ0m9hNJt16ONhEwOi.png",
-        "updated_at": "2026-12-27T01:09:16Z",
+        "updated_at": "2027-01-01T11:08:48Z",
         "status": "complete",
         "status_ar": "مكتمل"
       }
@@ -11117,7 +11141,7 @@
       }
     },
     "itunes:994392768": {
-      "scanned_at": "2026-12-27T10:20:09Z",
+      "scanned_at": "2027-01-01T11:08:18Z",
       "entry": {
         "id": "movie:tmdb:190859",
         "media_type": "movie",
@@ -11127,7 +11151,7 @@
         "title_ar": "القناص الأمريكي",
         "title_en": "American Sniper",
         "year": 2014,
-        "popularity": 15.0439,
+        "popularity": 13.282,
         "tmdb_url": "https://www.themoviedb.org/movie/190859",
         "tmdb_images_url": "https://www.themoviedb.org/movie/190859/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/190859/images/posters",
@@ -11238,7 +11262,7 @@
         },
         "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video69/v4/c3/d9/84/c3d984e6-8f0a-6527-7de9-f09df5d7cdb5/pr_source.lsr/2000x3000bb.jpg",
         "display_logo_url": null,
-        "updated_at": "2026-12-27T10:20:09Z",
+        "updated_at": "2027-01-01T11:08:18Z",
         "status": "missing_tmdb",
         "status_ar": "ناقص على TMDB"
       }
@@ -12652,7 +12676,7 @@
       }
     },
     "appletv:umc.cmc.5gf63v7zj97yiozkpj26lpy55": {
-      "scanned_at": "2026-12-27T10:20:26Z",
+      "scanned_at": "2027-01-01T11:08:43Z",
       "entry": {
         "id": "movie:tmdb:1050981",
         "media_type": "movie",
@@ -12662,7 +12686,7 @@
         "title_ar": "Being Heumann",
         "title_en": "Being Heumann",
         "year": 2026,
-        "popularity": 3.7572,
+        "popularity": 4.6063,
         "tmdb_url": "https://www.themoviedb.org/movie/1050981",
         "tmdb_images_url": "https://www.themoviedb.org/movie/1050981/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/1050981/images/posters",
@@ -12773,7 +12797,7 @@
         },
         "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/C1aHJzbqDImjSO2cbhsv7g/2000x3000nr.jpg",
         "display_logo_url": "https://is1-ssl.mzstatic.com/image/thumb/VpTr5c1VI01zz4yXvAbSPQ/1200x400.png",
-        "updated_at": "2026-12-27T10:20:26Z",
+        "updated_at": "2027-01-01T11:08:43Z",
         "status": "missing_tmdb",
         "status_ar": "ناقص على TMDB"
       }
@@ -13039,7 +13063,7 @@
       }
     },
     "itunes:1850661325": {
-      "scanned_at": "2026-12-28T11:34:30Z",
+      "scanned_at": "2027-01-01T11:08:09Z",
       "entry": {
         "id": "movie:tmdb:1054867",
         "media_type": "movie",
@@ -13049,7 +13073,7 @@
         "title_ar": "معركة تلو الأخرى",
         "title_en": "One Battle After Another",
         "year": 2025,
-        "popularity": 21.127,
+        "popularity": 21.5204,
         "tmdb_url": "https://www.themoviedb.org/movie/1054867",
         "tmdb_images_url": "https://www.themoviedb.org/movie/1054867/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/1054867/images/posters",
@@ -13169,7 +13193,7 @@
         },
         "display_poster_url": "https://image.tmdb.org/t/p/original/uGWHftQOEkR9Pc3GWKU6dOq8v8w.jpg",
         "display_logo_url": "https://image.tmdb.org/t/p/original/fP5gYmhcAw5lHgeEHr29e7xcKwj.png",
-        "updated_at": "2026-12-28T11:34:30Z",
+        "updated_at": "2027-01-01T11:08:09Z",
         "status": "complete",
         "status_ar": "مكتمل"
       }
@@ -13561,7 +13585,7 @@
       }
     },
     "itunes:6849291915": {
-      "scanned_at": "2026-12-28T11:34:35Z",
+      "scanned_at": "2027-01-01T11:08:17Z",
       "entry": {
         "id": "movie:tmdb:1084409",
         "media_type": "movie",
@@ -13571,7 +13595,7 @@
         "title_ar": "A Talent for Murder",
         "title_en": "A Talent for Murder",
         "year": 2026,
-        "popularity": 12.7711,
+        "popularity": 11.7081,
         "tmdb_url": "https://www.themoviedb.org/movie/1084409",
         "tmdb_images_url": "https://www.themoviedb.org/movie/1084409/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/1084409/images/posters",
@@ -13682,7 +13706,7 @@
         },
         "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f5/b5/5e/f5b55ed9-ffc3-4d7d-ab1b-3024d9c23dd6/FR_IF_TALENTFORMURDER_HD_000236_Source_Artwork_2000X3000.jpg/2000x3000bb.jpg",
         "display_logo_url": null,
-        "updated_at": "2026-12-28T11:34:35Z",
+        "updated_at": "2027-01-01T11:08:17Z",
         "status": "missing_tmdb",
         "status_ar": "ناقص على TMDB"
       }
@@ -14592,7 +14616,7 @@
       }
     },
     "itunes:599177836": {
-      "scanned_at": "2026-12-28T11:34:46Z",
+      "scanned_at": "2027-01-01T11:08:27Z",
       "entry": {
         "id": "movie:tmdb:34745",
         "media_type": "movie",
@@ -14602,7 +14626,7 @@
         "title_ar": "Catch Me... If You Can",
         "title_en": "Catch Me... If You Can",
         "year": 1989,
-        "popularity": 1.1029,
+        "popularity": 0.8098,
         "tmdb_url": "https://www.themoviedb.org/movie/34745",
         "tmdb_images_url": "https://www.themoviedb.org/movie/34745/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/34745/images/posters",
@@ -14713,7 +14737,7 @@
         },
         "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/a0/8c/15/a08c1524-1034-94d5-178e-3cf81793e708/pr_source.jpg/2000x3000bb.jpg",
         "display_logo_url": null,
-        "updated_at": "2026-12-28T11:34:46Z",
+        "updated_at": "2027-01-01T11:08:27Z",
         "status": "missing_tmdb",
         "status_ar": "ناقص على TMDB"
       }
@@ -15603,7 +15627,7 @@
       }
     },
     "appletv:umc.cmc.30gx1y8nwthydkrvhqu156p3": {
-      "scanned_at": "2026-12-28T11:34:57Z",
+      "scanned_at": "2027-01-01T11:08:45Z",
       "entry": {
         "id": "tv:tmdb:155537",
         "media_type": "tv",
@@ -15613,7 +15637,7 @@
         "title_ar": "Black Bird",
         "title_en": "Black Bird",
         "year": 2022,
-        "popularity": 19.2068,
+        "popularity": 20.1706,
         "tmdb_url": "https://www.themoviedb.org/tv/155537",
         "tmdb_images_url": "https://www.themoviedb.org/tv/155537/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/tv/155537/images/posters",
@@ -15724,7 +15748,7 @@
         },
         "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/tvxM4d4qb3n0qnRQGa1yog/2000x3000nr.jpg",
         "display_logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Y32QL6lS7G0Ng-9VFv0Zig/1200x400.png",
-        "updated_at": "2026-12-28T11:34:57Z",
+        "updated_at": "2027-01-01T11:08:45Z",
         "status": "missing_tmdb",
         "status_ar": "ناقص على TMDB"
       }
@@ -15857,7 +15881,7 @@
       }
     },
     "tmdb:movie:1248832": {
-      "scanned_at": "2026-12-28T11:35:00Z",
+      "scanned_at": "2027-01-01T11:08:46Z",
       "entry": {
         "id": "movie:tmdb:1248832",
         "media_type": "movie",
@@ -15867,7 +15891,7 @@
         "title_ar": "ديجر",
         "title_en": "Digger",
         "year": 2026,
-        "popularity": 45.819,
+        "popularity": 161.221,
         "tmdb_url": "https://www.themoviedb.org/movie/1248832",
         "tmdb_images_url": "https://www.themoviedb.org/movie/1248832/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/1248832/images/posters",
@@ -15883,8 +15907,8 @@
             "count": 6,
             "width": 2000,
             "height": 3000,
-            "vote_average": 3.334,
-            "vote_count": 1,
+            "vote_average": 1.75,
+            "vote_count": 2,
             "file_path": "/fyPWfieN86fdajgMuiZFZMgb9fp.jpg",
             "url": "https://image.tmdb.org/t/p/original/fyPWfieN86fdajgMuiZFZMgb9fp.jpg",
             "language": "ar",
@@ -15953,8 +15977,8 @@
           "count": 6,
           "width": 2000,
           "height": 3000,
-          "vote_average": 3.334,
-          "vote_count": 1,
+          "vote_average": 1.75,
+          "vote_count": 2,
           "file_path": "/fyPWfieN86fdajgMuiZFZMgb9fp.jpg",
           "url": "https://image.tmdb.org/t/p/original/fyPWfieN86fdajgMuiZFZMgb9fp.jpg",
           "language": "ar",
@@ -15984,13 +16008,13 @@
         },
         "display_poster_url": "https://image.tmdb.org/t/p/original/fyPWfieN86fdajgMuiZFZMgb9fp.jpg",
         "display_logo_url": "https://image.tmdb.org/t/p/original/j3C9AP47CiGUbcpdVAhD7StI067.png",
-        "updated_at": "2026-12-28T11:35:00Z",
+        "updated_at": "2027-01-01T11:08:46Z",
         "status": "complete",
         "status_ar": "مكتمل"
       }
     },
     "tmdb:movie:1300968": {
-      "scanned_at": "2026-12-28T11:35:00Z",
+      "scanned_at": "2027-01-01T11:08:46Z",
       "entry": {
         "id": "movie:tmdb:1300968",
         "media_type": "movie",
@@ -16000,7 +16024,7 @@
         "title_ar": "ألعاب الجوع: شروق الشمس عند الحصاد",
         "title_en": "The Hunger Games: Sunrise on the Reaping",
         "year": 2026,
-        "popularity": 129.2239,
+        "popularity": 273.0866,
         "tmdb_url": "https://www.themoviedb.org/movie/1300968",
         "tmdb_images_url": "https://www.themoviedb.org/movie/1300968/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/1300968/images/posters",
@@ -16024,15 +16048,16 @@
             "source": "tmdb"
           },
           "arabic_logo": {
-            "available": false,
-            "count": 0,
-            "width": null,
-            "height": null,
-            "vote_average": null,
-            "vote_count": null,
-            "file_path": null,
-            "url": null,
-            "language": "ar"
+            "available": true,
+            "count": 1,
+            "width": 2121,
+            "height": 715,
+            "vote_average": 0.0,
+            "vote_count": 0,
+            "file_path": "/bp8MkFX4dZR2q5FbdSxsdhoAgDt.png",
+            "url": "https://image.tmdb.org/t/p/original/bp8MkFX4dZR2q5FbdSxsdhoAgDt.png",
+            "language": "ar",
+            "source": "tmdb"
           },
           "arabic_backdrop": {
             "available": false,
@@ -16093,14 +16118,16 @@
           "source": "tmdb"
         },
         "arabic_logo": {
-          "available": false,
-          "count": 0,
-          "width": null,
-          "height": null,
-          "vote_average": null,
-          "url": null,
-          "source": "apple_itunes_sa",
-          "language": null
+          "available": true,
+          "count": 1,
+          "width": 2121,
+          "height": 715,
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "file_path": "/bp8MkFX4dZR2q5FbdSxsdhoAgDt.png",
+          "url": "https://image.tmdb.org/t/p/original/bp8MkFX4dZR2q5FbdSxsdhoAgDt.png",
+          "language": "ar",
+          "source": "tmdb"
         },
         "arabic_backdrop": {
           "available": false,
@@ -16113,14 +16140,14 @@
           "language": null
         },
         "display_poster_url": "https://image.tmdb.org/t/p/original/7RkdT3P9zZOh4vGPC3hlRwLxheR.jpg",
-        "display_logo_url": null,
-        "updated_at": "2026-12-28T11:35:00Z",
-        "status": "missing_tmdb",
-        "status_ar": "ناقص على TMDB"
+        "display_logo_url": "https://image.tmdb.org/t/p/original/bp8MkFX4dZR2q5FbdSxsdhoAgDt.png",
+        "updated_at": "2027-01-01T11:08:46Z",
+        "status": "complete",
+        "status_ar": "مكتمل"
       }
     },
     "tmdb:movie:1567605": {
-      "scanned_at": "2026-12-28T11:35:01Z",
+      "scanned_at": "2027-01-01T11:08:47Z",
       "entry": {
         "id": "movie:tmdb:1567605",
         "media_type": "movie",
@@ -16130,7 +16157,7 @@
         "title_ar": "إبنزر",
         "title_en": "Ebenezer",
         "year": 2026,
-        "popularity": 125.5494,
+        "popularity": 154.9799,
         "tmdb_url": "https://www.themoviedb.org/movie/1567605",
         "tmdb_images_url": "https://www.themoviedb.org/movie/1567605/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/1567605/images/posters",
@@ -16247,7 +16274,7 @@
         },
         "display_poster_url": "https://image.tmdb.org/t/p/original/hnk5KeRYtMovEPKEsGlffIr9YEJ.jpg",
         "display_logo_url": "https://image.tmdb.org/t/p/original/47RO6Z041jT6jpHX18nIJSwuzwH.png",
-        "updated_at": "2026-12-28T11:35:01Z",
+        "updated_at": "2027-01-01T11:08:47Z",
         "status": "complete",
         "status_ar": "مكتمل"
       }
@@ -16386,7 +16413,7 @@
       }
     },
     "itunes:1812671590": {
-      "scanned_at": "2026-12-29T11:00:32Z",
+      "scanned_at": "2027-01-01T11:08:11Z",
       "entry": {
         "id": "movie:tmdb:1512642",
         "media_type": "movie",
@@ -16396,7 +16423,7 @@
         "title_ar": "Dancing with the Devil: The Making of Sinners",
         "title_en": "Dancing with the Devil: The Making of Sinners",
         "year": 2025,
-        "popularity": 1.016,
+        "popularity": 0.6998,
         "tmdb_url": "https://www.themoviedb.org/movie/1512642",
         "tmdb_images_url": "https://www.themoviedb.org/movie/1512642/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/1512642/images/posters",
@@ -16507,13 +16534,13 @@
         },
         "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/74/e1/1d/74e11dea-d0ef-e605-0566-c63dbc85f0ae/SINNERS_TommyGun_V_DD_KA_TT_2000x3000_300dpi_AR.jpg/2000x3000bb.jpg",
         "display_logo_url": null,
-        "updated_at": "2026-12-29T11:00:32Z",
+        "updated_at": "2027-01-01T11:08:11Z",
         "status": "external_available",
         "status_ar": "متوفر بمصدر خارجي"
       }
     },
     "itunes:6827102437": {
-      "scanned_at": "2026-12-29T11:00:33Z",
+      "scanned_at": "2027-01-01T11:08:12Z",
       "entry": {
         "id": "movie:tmdb:1476746",
         "media_type": "movie",
@@ -16523,7 +16550,7 @@
         "title_ar": "The Florist",
         "title_en": "The Florist",
         "year": 2026,
-        "popularity": 6.2322,
+        "popularity": 5.6889,
         "tmdb_url": "https://www.themoviedb.org/movie/1476746",
         "tmdb_images_url": "https://www.themoviedb.org/movie/1476746/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/1476746/images/posters",
@@ -16634,7 +16661,7 @@
         },
         "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d4/4d/97/d44d9734-95fa-bd7b-1bdc-d21bb8c2bd72/The_Florist_AR_AppleTV_2x3_2000x3000.jpg/2000x3000bb.jpg",
         "display_logo_url": null,
-        "updated_at": "2026-12-29T11:00:33Z",
+        "updated_at": "2027-01-01T11:08:12Z",
         "status": "external_available",
         "status_ar": "متوفر بمصدر خارجي"
       }
@@ -18849,7 +18876,7 @@
       }
     },
     "appletv:umc.cmc.6lic0hhuxkrbem0n29vzjopii": {
-      "scanned_at": "2026-12-29T11:00:59Z",
+      "scanned_at": "2027-01-01T11:08:40Z",
       "entry": {
         "id": "movie:tmdb:1288069",
         "media_type": "movie",
@@ -18859,7 +18886,7 @@
         "title_ar": "Tenzing",
         "title_en": "Tenzing",
         "year": 2026,
-        "popularity": 14.9058,
+        "popularity": 13.0528,
         "tmdb_url": "https://www.themoviedb.org/movie/1288069",
         "tmdb_images_url": "https://www.themoviedb.org/movie/1288069/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/movie/1288069/images/posters",
@@ -18970,13 +18997,13 @@
         },
         "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/DxQ1P2C15OKnSeuqG3aItw/2000x3000nr.jpg",
         "display_logo_url": "https://is1-ssl.mzstatic.com/image/thumb/C0fOxZGfTfntifSO9gPZ7w/1200x400.png",
-        "updated_at": "2026-12-29T11:00:59Z",
+        "updated_at": "2027-01-01T11:08:40Z",
         "status": "missing_tmdb",
         "status_ar": "ناقص على TMDB"
       }
     },
     "appletv:umc.cmc.4v3f5oodan8l5jvjcj6lo8j34": {
-      "scanned_at": "2026-12-29T11:01:01Z",
+      "scanned_at": "2027-01-01T11:08:38Z",
       "entry": {
         "id": "tv:tmdb:343253",
         "media_type": "tv",
@@ -18986,7 +19013,7 @@
         "title_ar": "TIMBERLAKE",
         "title_en": "TIMBERLAKE",
         "year": 2026,
-        "popularity": 17.9985,
+        "popularity": 13.8805,
         "tmdb_url": "https://www.themoviedb.org/tv/343253",
         "tmdb_images_url": "https://www.themoviedb.org/tv/343253/images/posters",
         "tmdb_upload_url": "https://www.themoviedb.org/tv/343253/images/posters",
@@ -19097,7 +19124,7 @@
         },
         "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/YCAqHLajHh_xypX9sdfB0w/2000x3000nr.jpg",
         "display_logo_url": "https://is1-ssl.mzstatic.com/image/thumb/MJaW6UG5AWriA1A224g-bw/1200x400.png",
-        "updated_at": "2026-12-29T11:01:01Z",
+        "updated_at": "2027-01-01T11:08:38Z",
         "status": "missing_tmdb",
         "status_ar": "ناقص على TMDB"
       }
@@ -23440,6 +23467,1792 @@
         "updated_at": "2026-12-31T10:59:16Z",
         "status": "complete",
         "status_ar": "مكتمل"
+      }
+    },
+    "itunes:6807940518": {
+      "scanned_at": "2027-01-01T11:08:07Z",
+      "entry": {
+        "id": "movie:tmdb:1422011",
+        "media_type": "movie",
+        "tmdb_id": 1422011,
+        "itunes_id": 6807940518,
+        "appletv_id": null,
+        "title_ar": "It Ends",
+        "title_en": "It Ends",
+        "year": 2026,
+        "popularity": 5.5365,
+        "tmdb_url": "https://www.themoviedb.org/movie/1422011",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/1422011/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/1422011/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/1422011/images/logos",
+        "apple_url": "https://itunes.apple.com/sa/movie/it-ends/id6807940518?uo=2",
+        "sources": [
+          "tmdb",
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": true,
+            "count": 1,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/33/4a/9b/334a9b5e-0a55-6f8b-57d8-854c5193eda3/IT_ENDS_Arabic_AppleTV_2000x3000.png/2000x3000bb.jpg",
+            "source": "apple_itunes_sa",
+            "language": "ar"
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/33/4a/9b/334a9b5e-0a55-6f8b-57d8-854c5193eda3/IT_ENDS_Arabic_AppleTV_2000x3000.png/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": true,
+          "count": 1,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": null,
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/33/4a/9b/334a9b5e-0a55-6f8b-57d8-854c5193eda3/IT_ENDS_Arabic_AppleTV_2000x3000.png/2000x3000bb.jpg",
+          "source": "apple_itunes_sa",
+          "language": "ar"
+        },
+        "arabic_logo": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/33/4a/9b/334a9b5e-0a55-6f8b-57d8-854c5193eda3/IT_ENDS_Arabic_AppleTV_2000x3000.png/2000x3000bb.jpg",
+        "display_logo_url": null,
+        "updated_at": "2027-01-01T11:08:07Z",
+        "status": "external_available",
+        "status_ar": "متوفر بمصدر خارجي"
+      }
+    },
+    "itunes:1877359464": {
+      "scanned_at": "2027-01-01T11:08:10Z",
+      "entry": {
+        "id": "movie:tmdb:1198994",
+        "media_type": "movie",
+        "tmdb_id": 1198994,
+        "itunes_id": 1877359464,
+        "appletv_id": null,
+        "title_ar": "أرسل النجدة",
+        "title_en": "Send Help",
+        "year": 2026,
+        "popularity": 18.1717,
+        "tmdb_url": "https://www.themoviedb.org/movie/1198994",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/1198994/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/1198994/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/1198994/images/logos",
+        "apple_url": "https://itunes.apple.com/sa/movie/send-help/id1877359464?uo=2",
+        "sources": [
+          "tmdb",
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": true,
+            "count": 2,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": 3.334,
+            "vote_count": 1,
+            "file_path": "/nILCgrcm7Vt2deXcvcXbeIIWG0w.jpg",
+            "url": "https://image.tmdb.org/t/p/original/nILCgrcm7Vt2deXcvcXbeIIWG0w.jpg",
+            "language": "ar",
+            "source": "tmdb"
+          },
+          "arabic_logo": {
+            "available": true,
+            "count": 1,
+            "width": 1146,
+            "height": 444,
+            "vote_average": 0.0,
+            "vote_count": 0,
+            "file_path": "/4b0nyMff2dB4wfQCRaNW3xJpU34.png",
+            "url": "https://image.tmdb.org/t/p/original/4b0nyMff2dB4wfQCRaNW3xJpU34.png",
+            "language": "ar",
+            "source": "tmdb"
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": true,
+            "count": 1,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/40/d8/ac/40d8accb-05d1-b8da-90a9-ba6bdef50e5b/SendHelp_Apple_CoverArt_2000x3000_ARABIC.png/2000x3000bb.jpg",
+            "source": "apple_itunes_sa",
+            "language": "ar"
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/40/d8/ac/40d8accb-05d1-b8da-90a9-ba6bdef50e5b/SendHelp_Apple_CoverArt_2000x3000_ARABIC.png/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": true,
+          "count": 2,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": 3.334,
+          "vote_count": 1,
+          "file_path": "/nILCgrcm7Vt2deXcvcXbeIIWG0w.jpg",
+          "url": "https://image.tmdb.org/t/p/original/nILCgrcm7Vt2deXcvcXbeIIWG0w.jpg",
+          "language": "ar",
+          "source": "tmdb"
+        },
+        "arabic_logo": {
+          "available": true,
+          "count": 1,
+          "width": 1146,
+          "height": 444,
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "file_path": "/4b0nyMff2dB4wfQCRaNW3xJpU34.png",
+          "url": "https://image.tmdb.org/t/p/original/4b0nyMff2dB4wfQCRaNW3xJpU34.png",
+          "language": "ar",
+          "source": "tmdb"
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://image.tmdb.org/t/p/original/nILCgrcm7Vt2deXcvcXbeIIWG0w.jpg",
+        "display_logo_url": "https://image.tmdb.org/t/p/original/4b0nyMff2dB4wfQCRaNW3xJpU34.png",
+        "updated_at": "2027-01-01T11:08:10Z",
+        "status": "complete",
+        "status_ar": "مكتمل"
+      }
+    },
+    "itunes:1847025719": {
+      "scanned_at": "2027-01-01T11:08:14Z",
+      "entry": {
+        "id": "movie:tmdb:1241921",
+        "media_type": "movie",
+        "tmdb_id": 1241921,
+        "itunes_id": 1847025719,
+        "appletv_id": null,
+        "title_ar": "رحلة كبيرة وجريئة وجميلة",
+        "title_en": "A Big Bold Beautiful Journey",
+        "year": 2025,
+        "popularity": 6.7485,
+        "tmdb_url": "https://www.themoviedb.org/movie/1241921",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/1241921/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/1241921/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/1241921/images/logos",
+        "apple_url": "https://itunes.apple.com/sa/movie/a-big-bold-beautiful-journey/id1847025719?uo=2",
+        "sources": [
+          "tmdb",
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": true,
+            "count": 1,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": 0.0,
+            "vote_count": 0,
+            "file_path": "/xt69yabGAyKd2eI3Ix2vtuWvAsW.jpg",
+            "url": "https://image.tmdb.org/t/p/original/xt69yabGAyKd2eI3Ix2vtuWvAsW.jpg",
+            "language": "ar",
+            "source": "tmdb"
+          },
+          "arabic_logo": {
+            "available": true,
+            "count": 1,
+            "width": 277,
+            "height": 281,
+            "vote_average": 0.0,
+            "vote_count": 0,
+            "file_path": "/kqtAPbyvGKftOx5fqSjwd8ArjyC.png",
+            "url": "https://image.tmdb.org/t/p/original/kqtAPbyvGKftOx5fqSjwd8ArjyC.png",
+            "language": "ar",
+            "source": "tmdb"
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6c/0c/f3/6c0cf379-ba3a-7732-1d06-78ad41bbaf9b/tns.nkebream.lsr/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": true,
+          "count": 1,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "file_path": "/xt69yabGAyKd2eI3Ix2vtuWvAsW.jpg",
+          "url": "https://image.tmdb.org/t/p/original/xt69yabGAyKd2eI3Ix2vtuWvAsW.jpg",
+          "language": "ar",
+          "source": "tmdb"
+        },
+        "arabic_logo": {
+          "available": true,
+          "count": 1,
+          "width": 277,
+          "height": 281,
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "file_path": "/kqtAPbyvGKftOx5fqSjwd8ArjyC.png",
+          "url": "https://image.tmdb.org/t/p/original/kqtAPbyvGKftOx5fqSjwd8ArjyC.png",
+          "language": "ar",
+          "source": "tmdb"
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://image.tmdb.org/t/p/original/xt69yabGAyKd2eI3Ix2vtuWvAsW.jpg",
+        "display_logo_url": "https://image.tmdb.org/t/p/original/kqtAPbyvGKftOx5fqSjwd8ArjyC.png",
+        "updated_at": "2027-01-01T11:08:14Z",
+        "status": "complete",
+        "status_ar": "مكتمل"
+      }
+    },
+    "itunes:1578813601": {
+      "scanned_at": "2027-01-01T11:08:15Z",
+      "entry": {
+        "id": "movie:tmdb:185",
+        "media_type": "movie",
+        "tmdb_id": 185,
+        "itunes_id": 1578813601,
+        "appletv_id": null,
+        "title_ar": "برتقالة آلية",
+        "title_en": "A Clockwork Orange",
+        "year": 1971,
+        "popularity": 15.8483,
+        "tmdb_url": "https://www.themoviedb.org/movie/185",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/185/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/185/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/185/images/logos",
+        "apple_url": "https://itunes.apple.com/sa/movie/a-clockwork-orange/id1578813601?uo=2",
+        "sources": [
+          "tmdb",
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": true,
+            "count": 2,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": 1.75,
+            "vote_count": 2,
+            "file_path": "/9RQcdDtncWx0OVcxzCmyDEC8dNW.jpg",
+            "url": "https://image.tmdb.org/t/p/original/9RQcdDtncWx0OVcxzCmyDEC8dNW.jpg",
+            "language": "ar",
+            "source": "tmdb"
+          },
+          "arabic_logo": {
+            "available": true,
+            "count": 1,
+            "width": 795,
+            "height": 192,
+            "vote_average": 0.0,
+            "vote_count": 0,
+            "file_path": "/texGuufsfwMvxsPSHcHK5nkeRuX.png",
+            "url": "https://image.tmdb.org/t/p/original/texGuufsfwMvxsPSHcHK5nkeRuX.png",
+            "language": "ar",
+            "source": "tmdb"
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/de/d0/7f/ded07fe6-b84d-fe19-dd02-81322a741a61/pr_source.lsr/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": true,
+          "count": 2,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": 1.75,
+          "vote_count": 2,
+          "file_path": "/9RQcdDtncWx0OVcxzCmyDEC8dNW.jpg",
+          "url": "https://image.tmdb.org/t/p/original/9RQcdDtncWx0OVcxzCmyDEC8dNW.jpg",
+          "language": "ar",
+          "source": "tmdb"
+        },
+        "arabic_logo": {
+          "available": true,
+          "count": 1,
+          "width": 795,
+          "height": 192,
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "file_path": "/texGuufsfwMvxsPSHcHK5nkeRuX.png",
+          "url": "https://image.tmdb.org/t/p/original/texGuufsfwMvxsPSHcHK5nkeRuX.png",
+          "language": "ar",
+          "source": "tmdb"
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://image.tmdb.org/t/p/original/9RQcdDtncWx0OVcxzCmyDEC8dNW.jpg",
+        "display_logo_url": "https://image.tmdb.org/t/p/original/texGuufsfwMvxsPSHcHK5nkeRuX.png",
+        "updated_at": "2027-01-01T11:08:15Z",
+        "status": "complete",
+        "status_ar": "مكتمل"
+      }
+    },
+    "itunes:1800192092": {
+      "scanned_at": "2027-01-01T11:08:16Z",
+      "entry": {
+        "id": "movie:itunes:1800192092",
+        "media_type": "movie",
+        "tmdb_id": null,
+        "itunes_id": 1800192092,
+        "appletv_id": null,
+        "title_ar": null,
+        "title_en": "A Minecraft Movie (2025)",
+        "year": 2025,
+        "popularity": 0,
+        "tmdb_url": null,
+        "tmdb_images_url": null,
+        "tmdb_upload_url": null,
+        "tmdb_logo_images_url": null,
+        "apple_url": "https://itunes.apple.com/sa/movie/a-minecraft-movie-2025/id1800192092?uo=2",
+        "sources": [
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d5/ea/78/d5ea78ee-03ed-04e7-3e74-b42c297a48d2/MinecraftMovie_STD_PEST_V_DD_KA_TT_2000x3000_300dpi_EN.jpg/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": false,
+          "count": 0,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_logo": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d5/ea/78/d5ea78ee-03ed-04e7-3e74-b42c297a48d2/MinecraftMovie_STD_PEST_V_DD_KA_TT_2000x3000_300dpi_EN.jpg/2000x3000bb.jpg",
+        "display_logo_url": null,
+        "updated_at": "2027-01-01T11:08:16Z",
+        "status": "missing_tmdb",
+        "status_ar": "ناقص على TMDB"
+      }
+    },
+    "itunes:270084599": {
+      "scanned_at": "2027-01-01T11:08:19Z",
+      "entry": {
+        "id": "movie:itunes:270084599",
+        "media_type": "movie",
+        "tmdb_id": null,
+        "itunes_id": 270084599,
+        "appletv_id": null,
+        "title_ar": null,
+        "title_en": "Anastasia (1997)",
+        "year": 1997,
+        "popularity": 0,
+        "tmdb_url": null,
+        "tmdb_images_url": null,
+        "tmdb_upload_url": null,
+        "tmdb_logo_images_url": null,
+        "apple_url": "https://itunes.apple.com/sa/movie/anastasia-1997/id270084599?uo=2",
+        "sources": [
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/86/b4/b8/86b4b89c-7047-019e-8ad8-94d58634f8cc/FOX_ANASTASIA_TH_ITUNES_ARTWORK_WW_ARTWORK_EN-US_2000x3000_4O5VK9000000TE.lsr/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": false,
+          "count": 0,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_logo": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/86/b4/b8/86b4b89c-7047-019e-8ad8-94d58634f8cc/FOX_ANASTASIA_TH_ITUNES_ARTWORK_WW_ARTWORK_EN-US_2000x3000_4O5VK9000000TE.lsr/2000x3000bb.jpg",
+        "display_logo_url": null,
+        "updated_at": "2027-01-01T11:08:19Z",
+        "status": "missing_tmdb",
+        "status_ar": "ناقص على TMDB"
+      }
+    },
+    "itunes:345892608": {
+      "scanned_at": "2027-01-01T11:08:22Z",
+      "entry": {
+        "id": "movie:tmdb:4995",
+        "media_type": "movie",
+        "tmdb_id": 4995,
+        "itunes_id": 345892608,
+        "appletv_id": null,
+        "title_ar": "Boogie Nights",
+        "title_en": "Boogie Nights",
+        "year": 1997,
+        "popularity": 8.9841,
+        "tmdb_url": "https://www.themoviedb.org/movie/4995",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/4995/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/4995/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/4995/images/logos",
+        "apple_url": "https://itunes.apple.com/sa/movie/boogie-nights/id345892608?uo=2",
+        "sources": [
+          "tmdb",
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5d/68/78/5d6878df-8738-fe62-dcda-ab719245776b/Boogie_Nights_4K_V_KA_TT_2000x3000_EN.png/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": false,
+          "count": 0,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_logo": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5d/68/78/5d6878df-8738-fe62-dcda-ab719245776b/Boogie_Nights_4K_V_KA_TT_2000x3000_EN.png/2000x3000bb.jpg",
+        "display_logo_url": null,
+        "updated_at": "2027-01-01T11:08:22Z",
+        "status": "missing_tmdb",
+        "status_ar": "ناقص على TMDB"
+      }
+    },
+    "itunes:1635627017": {
+      "scanned_at": "2027-01-01T11:08:25Z",
+      "entry": {
+        "id": "movie:tmdb:718930",
+        "media_type": "movie",
+        "tmdb_id": 718930,
+        "itunes_id": 1635627017,
+        "appletv_id": null,
+        "title_ar": "قطار فائق السرعة",
+        "title_en": "Bullet Train",
+        "year": 2022,
+        "popularity": 16.1455,
+        "tmdb_url": "https://www.themoviedb.org/movie/718930",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/718930/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/718930/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/718930/images/logos",
+        "apple_url": "https://itunes.apple.com/sa/movie/bullet-train/id1635627017?uo=2",
+        "sources": [
+          "tmdb",
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": true,
+            "count": 2,
+            "width": 1334,
+            "height": 2000,
+            "vote_average": 1.75,
+            "vote_count": 2,
+            "file_path": "/d84Tzu7zoIyeBVA9Pa8rtzNye97.jpg",
+            "url": "https://image.tmdb.org/t/p/original/d84Tzu7zoIyeBVA9Pa8rtzNye97.jpg",
+            "language": "ar",
+            "source": "tmdb"
+          },
+          "arabic_logo": {
+            "available": true,
+            "count": 2,
+            "width": 1274,
+            "height": 416,
+            "vote_average": 0.0,
+            "vote_count": 0,
+            "file_path": "/n0hgPr6BhcRj0GbQ3cbPWmrZMdC.png",
+            "url": "https://image.tmdb.org/t/p/original/n0hgPr6BhcRj0GbQ3cbPWmrZMdC.png",
+            "language": "ar",
+            "source": "tmdb"
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/63/0d/50/630d5035-3f12-b7d2-783e-c1f554297a01/SPE_BULLET_TRAIN_TH_FINAL_WW_ARTWORK_EN_EN-AU_EN-GB_EN-US_2000x3000_3EU1PS000009KF.lsr/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": true,
+          "count": 2,
+          "width": 1334,
+          "height": 2000,
+          "vote_average": 1.75,
+          "vote_count": 2,
+          "file_path": "/d84Tzu7zoIyeBVA9Pa8rtzNye97.jpg",
+          "url": "https://image.tmdb.org/t/p/original/d84Tzu7zoIyeBVA9Pa8rtzNye97.jpg",
+          "language": "ar",
+          "source": "tmdb"
+        },
+        "arabic_logo": {
+          "available": true,
+          "count": 2,
+          "width": 1274,
+          "height": 416,
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "file_path": "/n0hgPr6BhcRj0GbQ3cbPWmrZMdC.png",
+          "url": "https://image.tmdb.org/t/p/original/n0hgPr6BhcRj0GbQ3cbPWmrZMdC.png",
+          "language": "ar",
+          "source": "tmdb"
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://image.tmdb.org/t/p/original/d84Tzu7zoIyeBVA9Pa8rtzNye97.jpg",
+        "display_logo_url": "https://image.tmdb.org/t/p/original/n0hgPr6BhcRj0GbQ3cbPWmrZMdC.png",
+        "updated_at": "2027-01-01T11:08:25Z",
+        "status": "complete",
+        "status_ar": "مكتمل"
+      }
+    },
+    "itunes:282715645": {
+      "scanned_at": "2027-01-01T11:08:28Z",
+      "entry": {
+        "id": "movie:tmdb:903",
+        "media_type": "movie",
+        "tmdb_id": 903,
+        "itunes_id": 282715645,
+        "appletv_id": null,
+        "title_ar": "Cool Hand Luke",
+        "title_en": "Cool Hand Luke",
+        "year": 1967,
+        "popularity": 5.6568,
+        "tmdb_url": "https://www.themoviedb.org/movie/903",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/903/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/903/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/903/images/logos",
+        "apple_url": "https://itunes.apple.com/sa/movie/cool-hand-luke/id282715645?uo=2",
+        "sources": [
+          "tmdb",
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b3/b8/33/b3b833ce-ce68-34d1-c147-1cf717e9097b/pr_source.lsr/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": false,
+          "count": 0,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_logo": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b3/b8/33/b3b833ce-ce68-34d1-c147-1cf717e9097b/pr_source.lsr/2000x3000bb.jpg",
+        "display_logo_url": null,
+        "updated_at": "2027-01-01T11:08:28Z",
+        "status": "missing_tmdb",
+        "status_ar": "ناقص على TMDB"
+      }
+    },
+    "itunes:826266153": {
+      "scanned_at": "2027-01-01T11:08:29Z",
+      "entry": {
+        "id": "movie:itunes:826266153",
+        "media_type": "movie",
+        "tmdb_id": null,
+        "itunes_id": 826266153,
+        "appletv_id": null,
+        "title_ar": null,
+        "title_en": "Dune (1984)",
+        "year": 1984,
+        "popularity": 0,
+        "tmdb_url": null,
+        "tmdb_images_url": null,
+        "tmdb_upload_url": null,
+        "tmdb_logo_images_url": null,
+        "apple_url": "https://itunes.apple.com/sa/movie/dune-1984/id826266153?uo=2",
+        "sources": [
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video127/v4/2b/34/01/2b340147-78e4-e8da-9e09-747a8d3a57d0/Dune_ENG_1400x2100.jpg/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": false,
+          "count": 0,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_logo": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video127/v4/2b/34/01/2b340147-78e4-e8da-9e09-747a8d3a57d0/Dune_ENG_1400x2100.jpg/2000x3000bb.jpg",
+        "display_logo_url": null,
+        "updated_at": "2027-01-01T11:08:29Z",
+        "status": "missing_tmdb",
+        "status_ar": "ناقص على TMDB"
+      }
+    },
+    "itunes:6818671515": {
+      "scanned_at": "2027-01-01T11:08:31Z",
+      "entry": {
+        "id": "movie:tmdb:1749825",
+        "media_type": "movie",
+        "tmdb_id": 1749825,
+        "itunes_id": 6818671515,
+        "appletv_id": null,
+        "title_ar": "Ebenezer Scrooge: A Christmas Carol Horror",
+        "title_en": "Ebenezer Scrooge: A Christmas Carol Horror",
+        "year": 2026,
+        "popularity": 4.9587,
+        "tmdb_url": "https://www.themoviedb.org/movie/1749825",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/1749825/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/1749825/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/1749825/images/logos",
+        "apple_url": "https://itunes.apple.com/sa/movie/ebenezer/id6818671515?uo=2",
+        "sources": [
+          "tmdb",
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/9f/56/4c/9f564cb0-0a1d-7223-0d61-385f99cc244e/Ebenezer_EN_2000x3000.jpg/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": false,
+          "count": 0,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_logo": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/9f/56/4c/9f564cb0-0a1d-7223-0d61-385f99cc244e/Ebenezer_EN_2000x3000.jpg/2000x3000bb.jpg",
+        "display_logo_url": null,
+        "updated_at": "2027-01-01T11:08:31Z",
+        "status": "missing_tmdb",
+        "status_ar": "ناقص على TMDB"
+      }
+    },
+    "itunes:314029341": {
+      "scanned_at": "2027-01-01T11:08:32Z",
+      "entry": {
+        "id": "movie:tmdb:237353",
+        "media_type": "movie",
+        "tmdb_id": 237353,
+        "itunes_id": 314029341,
+        "appletv_id": null,
+        "title_ar": "Through the Eyes of Forrest Gump",
+        "title_en": "Through the Eyes of Forrest Gump",
+        "year": 1994,
+        "popularity": 0.8313,
+        "tmdb_url": "https://www.themoviedb.org/movie/237353",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/237353/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/237353/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/237353/images/logos",
+        "apple_url": "https://itunes.apple.com/sa/movie/forrest-gump/id314029341?uo=2",
+        "sources": [
+          "tmdb",
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/48/00/b7/4800b756-1fe8-550b-75e1-98a95278db11/ForrestGump_2019Update_EN_Cover_2000x3000_US.jpg/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": false,
+          "count": 0,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_logo": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/48/00/b7/4800b756-1fe8-550b-75e1-98a95278db11/ForrestGump_2019Update_EN_Cover_2000x3000_US.jpg/2000x3000bb.jpg",
+        "display_logo_url": null,
+        "updated_at": "2027-01-01T11:08:32Z",
+        "status": "missing_tmdb",
+        "status_ar": "ناقص على TMDB"
+      }
+    },
+    "itunes:6821196466": {
+      "scanned_at": "2027-01-01T11:08:34Z",
+      "entry": {
+        "id": "movie:tmdb:1860797",
+        "media_type": "movie",
+        "tmdb_id": 1860797,
+        "itunes_id": 6821196466,
+        "appletv_id": null,
+        "title_ar": "TJPW FALL TOUR 2026～Ray of Hope～FINAL",
+        "title_en": "TJPW Fall Tour 2026 ~Ray of Hope~ Final",
+        "year": 2026,
+        "popularity": 0.8564,
+        "tmdb_url": "https://www.themoviedb.org/movie/1860797",
+        "tmdb_images_url": "https://www.themoviedb.org/movie/1860797/images/posters",
+        "tmdb_upload_url": "https://www.themoviedb.org/movie/1860797/images/posters",
+        "tmdb_logo_images_url": "https://www.themoviedb.org/movie/1860797/images/logos",
+        "apple_url": "https://itunes.apple.com/sa/movie/hope-2026/id6821196466?uo=2",
+        "sources": [
+          "tmdb",
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "vote_count": null,
+            "file_path": null,
+            "url": null,
+            "language": "ar"
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2c/69/66/2c696657-3b81-35fc-daed-eb5450d9c195/SPE_HOPE_TH_WW_ARTWORK_EN-US_2000x3000_3U6QFC000007ZE.jpg/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": false,
+          "count": 0,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_logo": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2c/69/66/2c696657-3b81-35fc-daed-eb5450d9c195/SPE_HOPE_TH_WW_ARTWORK_EN-US_2000x3000_3U6QFC000007ZE.jpg/2000x3000bb.jpg",
+        "display_logo_url": null,
+        "updated_at": "2027-01-01T11:08:34Z",
+        "status": "missing_tmdb",
+        "status_ar": "ناقص على TMDB"
+      }
+    },
+    "itunes:1840536879": {
+      "scanned_at": "2027-01-01T11:08:35Z",
+      "entry": {
+        "id": "movie:itunes:1840536879",
+        "media_type": "movie",
+        "tmdb_id": null,
+        "itunes_id": 1840536879,
+        "appletv_id": null,
+        "title_ar": null,
+        "title_en": "How to Train Your Dragon (2025)",
+        "year": 2025,
+        "popularity": 0,
+        "tmdb_url": null,
+        "tmdb_images_url": null,
+        "tmdb_upload_url": null,
+        "tmdb_logo_images_url": null,
+        "apple_url": "https://itunes.apple.com/sa/movie/how-to-train-your-dragon-2025/id1840536879?uo=2",
+        "sources": [
+          "apple_itunes_sa"
+        ],
+        "tmdb": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "tmdb",
+            "language": null
+          }
+        },
+        "external": {
+          "arabic_poster": {
+            "available": false,
+            "count": 0,
+            "width": 2000,
+            "height": 3000,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_logo": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "arabic_backdrop": {
+            "available": false,
+            "count": 0,
+            "width": null,
+            "height": null,
+            "vote_average": null,
+            "url": null,
+            "source": "apple_itunes_sa",
+            "language": null
+          },
+          "raw_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/9c/33/97/9c3397ac-bf9c-f22e-1e8a-d3483fffdd85/tns.trawbyjo.lsr/2000x3000bb.jpg",
+          "raw_logo_url": null
+        },
+        "arabic_poster": {
+          "available": false,
+          "count": 0,
+          "width": 2000,
+          "height": 3000,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_logo": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "arabic_backdrop": {
+          "available": false,
+          "count": 0,
+          "width": null,
+          "height": null,
+          "vote_average": null,
+          "url": null,
+          "source": "apple_itunes_sa",
+          "language": null
+        },
+        "display_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/9c/33/97/9c3397ac-bf9c-f22e-1e8a-d3483fffdd85/tns.trawbyjo.lsr/2000x3000bb.jpg",
+        "display_logo_url": null,
+        "updated_at": "2027-01-01T11:08:35Z",
+        "status": "missing_tmdb",
+        "status_ar": "ناقص على TMDB"
       }
     }
   }
