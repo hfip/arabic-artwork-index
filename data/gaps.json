@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T11:08:48Z",
-  "count": 48,
+  "generated_at": "2027-01-02T10:26:35Z",
+  "count": 49,
   "gaps": [
     {
       "id": "movie:tmdb:695721",
@@ -59,34 +59,6 @@
       "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
     },
     {
-      "id": "movie:tmdb:1422011",
-      "tmdb_id": 1422011,
-      "itunes_id": 6807940518,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": "It Ends",
-      "title_en": "It Ends",
-      "year": 2026,
-      "popularity": 5.5365,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": true,
-      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/33/4a/9b/334a9b5e-0a55-6f8b-57d8-854c5193eda3/IT_ENDS_Arabic_AppleTV_2000x3000.png/2000x3000bb.jpg",
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1422011",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1422011/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/it-ends/id6807940518?uo=2",
-      "priority": 135,
-      "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
-    },
-    {
       "id": "movie:tmdb:1729088",
       "tmdb_id": 1729088,
       "itunes_id": 1880810604,
@@ -111,34 +83,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1729088",
       "tmdb_images_url": "https://www.themoviedb.org/movie/1729088/images/posters",
       "apple_url": "https://itunes.apple.com/sa/movie/project-hail-mary/id1880810604?uo=2",
-      "priority": 130,
-      "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
-    },
-    {
-      "id": "movie:tmdb:1512642",
-      "tmdb_id": 1512642,
-      "itunes_id": 1812671590,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": "Dancing with the Devil: The Making of Sinners",
-      "title_en": "Dancing with the Devil: The Making of Sinners",
-      "year": 2025,
-      "popularity": 0.6998,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": true,
-      "external_poster_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/74/e1/1d/74e11dea-d0ef-e605-0566-c63dbc85f0ae/SINNERS_TommyGun_V_DD_KA_TT_2000x3000_300dpi_AR.jpg/2000x3000bb.jpg",
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1512642",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1512642/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/sinners/id1812671590?uo=2",
       "priority": 130,
       "reason": "ناقص على TMDB (البوستر والشعار) مع توفر نسخة رسمية خارجية"
     },
@@ -507,34 +451,6 @@
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "tv:tmdb:343253",
-      "tmdb_id": 343253,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.4v3f5oodan8l5jvjcj6lo8j34",
-      "media_type": "tv",
-      "title_ar": "TIMBERLAKE",
-      "title_en": "TIMBERLAKE",
-      "year": 2026,
-      "popularity": 13.8805,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/tv/343253",
-      "tmdb_images_url": "https://www.themoviedb.org/tv/343253/images/posters",
-      "apple_url": "https://tv.apple.com/sa/show/timberlake/umc.cmc.4v3f5oodan8l5jvjcj6lo8j34?l=ar",
-      "priority": 93,
-      "reason": "ناقص على TMDB: البوستر والشعار"
-    },
-    {
       "id": "movie:tmdb:190859",
       "tmdb_id": 190859,
       "itunes_id": 994392768,
@@ -559,34 +475,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/190859",
       "tmdb_images_url": "https://www.themoviedb.org/movie/190859/images/posters",
       "apple_url": "https://itunes.apple.com/sa/movie/american-sniper/id994392768?uo=2",
-      "priority": 93,
-      "reason": "ناقص على TMDB: البوستر والشعار"
-    },
-    {
-      "id": "movie:tmdb:1288069",
-      "tmdb_id": 1288069,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.6lic0hhuxkrbem0n29vzjopii",
-      "media_type": "movie",
-      "title_ar": "Tenzing",
-      "title_en": "Tenzing",
-      "year": 2026,
-      "popularity": 13.0528,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1288069",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1288069/images/posters",
-      "apple_url": "https://tv.apple.com/sa/movie/tenzing/umc.cmc.6lic0hhuxkrbem0n29vzjopii?l=ar",
       "priority": 93,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
@@ -703,60 +591,31 @@
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "tv:tmdb:258230",
-      "tmdb_id": 258230,
+      "id": "movie:tmdb:940009",
+      "tmdb_id": 940009,
       "itunes_id": null,
-      "appletv_id": "umc.cmc.4pbw9c936a4pigdvsg23u2bsa",
-      "media_type": "tv",
-      "title_ar": "Last Seen",
-      "title_en": "Last Seen",
-      "year": 2026,
-      "popularity": 11.0679,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/tv/258230",
-      "tmdb_images_url": "https://www.themoviedb.org/tv/258230/images/posters",
-      "apple_url": "https://tv.apple.com/sa/show/last-seen/umc.cmc.4pbw9c936a4pigdvsg23u2bsa?l=ar",
-      "priority": 91,
-      "reason": "ناقص على TMDB: البوستر والشعار"
-    },
-    {
-      "id": "movie:tmdb:516486",
-      "tmdb_id": 516486,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.o5z5ztufuu3uv8lx7m0jcega",
+      "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "Greyhound",
-      "title_en": "Greyhound",
-      "year": 2020,
-      "popularity": 10.8722,
+      "title_ar": "راي غان",
+      "title_en": "Ray Gunn",
+      "year": 2026,
+      "popularity": 129.195,
       "missing": [
-        "poster",
-        "logo"
+        "poster"
       ],
       "external_arabic_artwork": false,
       "external_poster_url": null,
       "external_logo_url": null,
       "external_sources": [
         "tmdb",
-        "apple_tv_sa"
+        "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/516486",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/516486/images/posters",
-      "apple_url": "https://tv.apple.com/sa/movie/greyhound/umc.cmc.o5z5ztufuu3uv8lx7m0jcega?l=ar",
+      "tmdb_url": "https://www.themoviedb.org/movie/940009",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/940009/images/posters",
+      "apple_url": null,
       "priority": 90,
-      "reason": "ناقص على TMDB: البوستر والشعار"
+      "reason": "ناقص على TMDB: البوستر"
     },
     {
       "id": "movie:tmdb:1137844",
@@ -783,6 +642,34 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1137844",
       "tmdb_images_url": "https://www.themoviedb.org/movie/1137844/images/posters",
       "apple_url": "https://tv.apple.com/sa/movie/mayday/umc.cmc.shin43vzfoz3h4ggx41z8rf?l=ar",
+      "priority": 90,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:1461490",
+      "tmdb_id": 1461490,
+      "itunes_id": 6840185472,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "Hershey",
+      "title_en": "Hershey",
+      "year": 2026,
+      "popularity": 10.0549,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1461490",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1461490/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/hershey/id6840185472?uo=2",
       "priority": 90,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
@@ -815,15 +702,15 @@
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:tmdb:4995",
-      "tmdb_id": 4995,
-      "itunes_id": 345892608,
+      "id": "movie:tmdb:516486",
+      "tmdb_id": 516486,
+      "itunes_id": 1805971117,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "Boogie Nights",
-      "title_en": "Boogie Nights",
-      "year": 1997,
-      "popularity": 8.9841,
+      "title_ar": "Greyhound",
+      "title_en": "Greyhound",
+      "year": 2020,
+      "popularity": 8.9955,
       "missing": [
         "poster",
         "logo"
@@ -836,10 +723,38 @@
         "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/4995",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/4995/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/boogie-nights/id345892608?uo=2",
+      "tmdb_url": "https://www.themoviedb.org/movie/516486",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/516486/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/greyhound/id1805971117?uo=2",
       "priority": 88,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "tv:tmdb:234310",
+      "tmdb_id": 234310,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.k92ure4ft8lmbfhynpk3xpb4",
+      "media_type": "tv",
+      "title_ar": "Where's Wanda?",
+      "title_en": "Where's Wanda?",
+      "year": 2024,
+      "popularity": 6.2461,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/234310",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/234310/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/wheres-wanda/umc.cmc.k92ure4ft8lmbfhynpk3xpb4?l=ar",
+      "priority": 86,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
@@ -871,15 +786,15 @@
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:tmdb:903",
-      "tmdb_id": 903,
-      "itunes_id": 282715645,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": "Cool Hand Luke",
-      "title_en": "Cool Hand Luke",
-      "year": 1967,
-      "popularity": 5.6568,
+      "id": "tv:tmdb:312693",
+      "tmdb_id": 312693,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.6x0wb0zjilppb9tlwlva08izm",
+      "media_type": "tv",
+      "title_ar": "Small Prophets",
+      "title_en": "Small Prophets",
+      "year": 2026,
+      "popularity": 5.951,
       "missing": [
         "poster",
         "logo"
@@ -889,40 +804,12 @@
       "external_logo_url": null,
       "external_sources": [
         "tmdb",
-        "apple_itunes_sa"
+        "apple_tv_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/903",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/903/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/cool-hand-luke/id282715645?uo=2",
-      "priority": 85,
-      "reason": "ناقص على TMDB: البوستر والشعار"
-    },
-    {
-      "id": "movie:tmdb:616820",
-      "tmdb_id": 616820,
-      "itunes_id": 1668032018,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": "نهاية الهالوين",
-      "title_en": "Halloween Ends",
-      "year": 2022,
-      "popularity": 5.5998,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/616820",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/616820/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/halloween-ends-2022/id1668032018?uo=2",
+      "tmdb_url": "https://www.themoviedb.org/tv/312693",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/312693/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/small-prophets/umc.cmc.6x0wb0zjilppb9tlwlva08izm?l=ar",
       "priority": 85,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
@@ -955,15 +842,15 @@
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:tmdb:1050981",
-      "tmdb_id": 1050981,
+      "id": "tv:tmdb:306179",
+      "tmdb_id": 306179,
       "itunes_id": null,
-      "appletv_id": "umc.cmc.5gf63v7zj97yiozkpj26lpy55",
-      "media_type": "movie",
-      "title_ar": "Being Heumann",
-      "title_en": "Being Heumann",
+      "appletv_id": "umc.cmc.1fhnal2vix2077ouh1hjy2eoc",
+      "media_type": "tv",
+      "title_ar": "Awkwafina: The Unlikely Cook",
+      "title_en": "Awkwafina: The Unlikely Cook",
       "year": 2026,
-      "popularity": 4.6063,
+      "popularity": 4.8367,
       "missing": [
         "poster",
         "logo"
@@ -976,22 +863,78 @@
         "apple_tv_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1050981",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1050981/images/posters",
-      "apple_url": "https://tv.apple.com/sa/movie/being-heumann/umc.cmc.5gf63v7zj97yiozkpj26lpy55?l=ar",
+      "tmdb_url": "https://www.themoviedb.org/tv/306179",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/306179/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/awkwafina-the-unlikely-cook/umc.cmc.1fhnal2vix2077ouh1hjy2eoc?l=ar",
       "priority": 84,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:tmdb:1545909",
-      "tmdb_id": 1545909,
-      "itunes_id": 1896829195,
+      "id": "movie:tmdb:1059064",
+      "tmdb_id": 1059064,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.3ocr6483492qm53io2bsy2o69",
+      "media_type": "movie",
+      "title_ar": "The Instigators",
+      "title_en": "The Instigators",
+      "year": 2024,
+      "popularity": 4.3589,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1059064",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1059064/images/posters",
+      "apple_url": "https://tv.apple.com/sa/movie/the-instigators/umc.cmc.3ocr6483492qm53io2bsy2o69?l=ar",
+      "priority": 84,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "tv:tmdb:291361",
+      "tmdb_id": 291361,
+      "itunes_id": null,
+      "appletv_id": "umc.cmc.2yhce9h11ctctdi23b29k1ek3",
+      "media_type": "tv",
+      "title_ar": "Knife Edge: Chasing Michelin Stars",
+      "title_en": "Knife Edge: Chasing Michelin Stars",
+      "year": 2025,
+      "popularity": 3.5412,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_tv_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/tv/291361",
+      "tmdb_images_url": "https://www.themoviedb.org/tv/291361/images/posters",
+      "apple_url": "https://tv.apple.com/sa/show/knife-edge-chasing-michelin-stars/umc.cmc.2yhce9h11ctctdi23b29k1ek3?l=ar",
+      "priority": 83,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:1165487",
+      "tmdb_id": 1165487,
+      "itunes_id": 1691967413,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "Goat",
-      "title_en": "Goat",
-      "year": 2025,
-      "popularity": 1.1871,
+      "title_ar": "Marvel Studios Assembled: The Making of the Guardians of the Galaxy Vol. 3",
+      "title_en": "Marvel Studios Assembled: The Making of the Guardians of the Galaxy Vol. 3",
+      "year": 2023,
+      "popularity": 1.3872,
       "missing": [
         "poster",
         "logo"
@@ -1004,22 +947,22 @@
         "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1545909",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1545909/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/goat/id1896829195?uo=2",
+      "tmdb_url": "https://www.themoviedb.org/movie/1165487",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1165487/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/guardians-of-the-galaxy-vol-3/id1691967413?uo=2",
       "priority": 81,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
-      "id": "movie:tmdb:1860797",
-      "tmdb_id": 1860797,
-      "itunes_id": 6821196466,
+      "id": "movie:tmdb:473941",
+      "tmdb_id": 473941,
+      "itunes_id": 1104012532,
       "appletv_id": null,
       "media_type": "movie",
-      "title_ar": "TJPW FALL TOUR 2026～Ray of Hope～FINAL",
-      "title_en": "TJPW Fall Tour 2026 ~Ray of Hope~ Final",
-      "year": 2026,
-      "popularity": 0.8564,
+      "title_ar": "Captain America: Civil War Re-enactors",
+      "title_en": "Captain America: Civil War Re-enactors",
+      "year": 2016,
+      "popularity": 1.0528,
       "missing": [
         "poster",
         "logo"
@@ -1032,9 +975,37 @@
         "apple_itunes_sa"
       ],
       "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/movie/1860797",
-      "tmdb_images_url": "https://www.themoviedb.org/movie/1860797/images/posters",
-      "apple_url": "https://itunes.apple.com/sa/movie/hope-2026/id6821196466?uo=2",
+      "tmdb_url": "https://www.themoviedb.org/movie/473941",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/473941/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/captain-america-civil-war/id1104012532?uo=2",
+      "priority": 81,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:581012",
+      "tmdb_id": 581012,
+      "itunes_id": 1454015430,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "The Green Book: Guide to Freedom",
+      "title_en": "The Green Book: Guide to Freedom",
+      "year": 2019,
+      "popularity": 0.9257,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/581012",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/581012/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/green-book/id1454015430?uo=2",
       "priority": 80,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
@@ -1123,6 +1094,62 @@
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
     {
+      "id": "movie:tmdb:1676498",
+      "tmdb_id": 1676498,
+      "itunes_id": 6800082980,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "The Gymnasts of Fisherman Colony",
+      "title_en": "The Gymnasts of Fisherman Colony",
+      "year": 2026,
+      "popularity": 0.3833,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1676498",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1676498/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/colony/id6800082980?uo=2",
+      "priority": 80,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:1536818",
+      "tmdb_id": 1536818,
+      "itunes_id": 1778694892,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "Radio Rambo Amadeus",
+      "title_en": "Radio Rambo Amadeus",
+      "year": 2025,
+      "popularity": 0.2015,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/1536818",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/1536818/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/amadeus/id1778694892?uo=2",
+      "priority": 80,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
       "id": "movie:tmdb:283304",
       "tmdb_id": 283304,
       "itunes_id": 272819260,
@@ -1147,6 +1174,34 @@
       "tmdb_url": "https://www.themoviedb.org/movie/283304",
       "tmdb_images_url": "https://www.themoviedb.org/movie/283304/images/posters",
       "apple_url": "https://itunes.apple.com/sa/movie/eyes-wide-shut/id272819260?uo=2",
+      "priority": 80,
+      "reason": "ناقص على TMDB: البوستر والشعار"
+    },
+    {
+      "id": "movie:tmdb:733388",
+      "tmdb_id": 733388,
+      "itunes_id": 1079798545,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": "Carol",
+      "title_en": "Carol",
+      "year": 2016,
+      "popularity": 0.0828,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "tmdb",
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": true,
+      "tmdb_url": "https://www.themoviedb.org/movie/733388",
+      "tmdb_images_url": "https://www.themoviedb.org/movie/733388/images/posters",
+      "apple_url": "https://itunes.apple.com/sa/movie/carol/id1079798545?uo=2",
       "priority": 80,
       "reason": "ناقص على TMDB: البوستر والشعار"
     },
@@ -1205,41 +1260,68 @@
       "reason": "ناقص على TMDB: الشعار"
     },
     {
-      "id": "tv:tmdb:136311",
-      "tmdb_id": 136311,
-      "itunes_id": null,
-      "appletv_id": "umc.cmc.apzybj6eqf6pzccd97kev7bs",
-      "media_type": "tv",
-      "title_ar": "التضاءل",
-      "title_en": "Shrinking",
+      "id": "movie:itunes:299020164",
+      "tmdb_id": null,
+      "itunes_id": 299020164,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": null,
+      "title_en": "12 Angry Men (1957)",
+      "year": 1957,
+      "popularity": 0,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": false,
+      "tmdb_url": null,
+      "tmdb_images_url": null,
+      "apple_url": "https://itunes.apple.com/sa/movie/12-angry-men-1957/id299020164?uo=2",
+      "priority": 70,
+      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
+    },
+    {
+      "id": "movie:itunes:1503830300",
+      "tmdb_id": null,
+      "itunes_id": 1503830300,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": null,
+      "title_en": "1917",
+      "year": 2020,
+      "popularity": 0,
+      "missing": [
+        "poster",
+        "logo"
+      ],
+      "external_arabic_artwork": false,
+      "external_poster_url": null,
+      "external_logo_url": null,
+      "external_sources": [
+        "apple_itunes_sa"
+      ],
+      "tmdb_checked": false,
+      "tmdb_url": null,
+      "tmdb_images_url": null,
+      "apple_url": "https://itunes.apple.com/sa/movie/1917/id1503830300?uo=2",
+      "priority": 70,
+      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
+    },
+    {
+      "id": "movie:itunes:1718330091",
+      "tmdb_id": null,
+      "itunes_id": 1718330091,
+      "appletv_id": null,
+      "media_type": "movie",
+      "title_ar": null,
+      "title_en": "Dumb Money (Unrated Edition)",
       "year": 2023,
-      "popularity": 40.2085,
-      "missing": [
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "tmdb",
-        "apple_tv_sa"
-      ],
-      "tmdb_checked": true,
-      "tmdb_url": "https://www.themoviedb.org/tv/136311",
-      "tmdb_images_url": "https://www.themoviedb.org/tv/136311/images/posters",
-      "apple_url": "https://tv.apple.com/sa/show/shrinking/umc.cmc.apzybj6eqf6pzccd97kev7bs?l=ar",
-      "priority": 70,
-      "reason": "ناقص على TMDB: الشعار"
-    },
-    {
-      "id": "movie:itunes:1800192092",
-      "tmdb_id": null,
-      "itunes_id": 1800192092,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "A Minecraft Movie (2025)",
-      "year": 2025,
       "popularity": 0,
       "missing": [
         "poster",
@@ -1254,19 +1336,19 @@
       "tmdb_checked": false,
       "tmdb_url": null,
       "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/a-minecraft-movie-2025/id1800192092?uo=2",
+      "apple_url": "https://itunes.apple.com/sa/movie/dumb-money-unrated-edition/id1718330091?uo=2",
       "priority": 70,
       "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
     },
     {
-      "id": "movie:itunes:270084599",
+      "id": "movie:itunes:282110414",
       "tmdb_id": null,
-      "itunes_id": 270084599,
+      "itunes_id": 282110414,
       "appletv_id": null,
       "media_type": "movie",
       "title_ar": null,
-      "title_en": "Anastasia (1997)",
-      "year": 1997,
+      "title_en": "For a Few Dollars More",
+      "year": 1965,
       "popularity": 0,
       "missing": [
         "poster",
@@ -1281,61 +1363,7 @@
       "tmdb_checked": false,
       "tmdb_url": null,
       "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/anastasia-1997/id270084599?uo=2",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:itunes:826266153",
-      "tmdb_id": null,
-      "itunes_id": 826266153,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "Dune (1984)",
-      "year": 1984,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/dune-1984/id826266153?uo=2",
-      "priority": 70,
-      "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
-    },
-    {
-      "id": "movie:itunes:1840536879",
-      "tmdb_id": null,
-      "itunes_id": 1840536879,
-      "appletv_id": null,
-      "media_type": "movie",
-      "title_ar": null,
-      "title_en": "How to Train Your Dragon (2025)",
-      "year": 2025,
-      "popularity": 0,
-      "missing": [
-        "poster",
-        "logo"
-      ],
-      "external_arabic_artwork": false,
-      "external_poster_url": null,
-      "external_logo_url": null,
-      "external_sources": [
-        "apple_itunes_sa"
-      ],
-      "tmdb_checked": false,
-      "tmdb_url": null,
-      "tmdb_images_url": null,
-      "apple_url": "https://itunes.apple.com/sa/movie/how-to-train-your-dragon-2025/id1840536879?uo=2",
+      "apple_url": "https://itunes.apple.com/sa/movie/for-a-few-dollars-more/id282110414?uo=2",
       "priority": 70,
       "reason": "تعذر مطابقة العنوان على TMDB، وناقص البوستر والشعار"
     }
